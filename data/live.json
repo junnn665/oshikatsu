@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:02:23+09:00",
+ "updated": "2026-11-29T20:52:29+09:00",
  "oshi": {
   "geinin": [
    "令和ロマン",
@@ -17,6 +17,422 @@
   ]
  },
  "items": [
+  {
+   "id": "4a65f1396beb13e7",
+   "title": "yutori、ONEMAN TOUR 2027 開催決定！シングル「声」CD付属TVアニメ『朱色の仮面』描き下ろしワイドキャップステッカー絵柄公開",
+   "link": "https://www.thefirsttimes.jp/news/0000928096/",
+   "source": "THE FIRST TIMES",
+   "image": "https://www.thefirsttimes.jp/admin/wp-content/uploads/5026/11/20261129-haya-142001-1200x630.jpg",
+   "published": "2026-11-29T20:31:37+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "yutori、ONEMAN TOUR 2027 開催決定！シングル「声」CD付属TVアニメ『朱色の仮面』描き下ろしワイドキャップステッカー絵柄公開 THE FIRST TIMES",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "kettei",
+   "areas": [],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "e3936b87a1cfd32b",
+   "title": "yutori、2027年3月よりワンマンツアー開催",
+   "link": "https://barks.jp/news/1107443",
+   "source": "BARKS",
+   "image": "https://new-img.barks.jp/wp-content/uploads/2026/03/31113333/yutori_2026AP.jpg",
+   "published": "2026-11-29T20:30:00+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "yutori、2027年3月よりワンマンツアー開催 BARKS",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "kettei",
+   "areas": [],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [
+    {
+     "site": "ぴあ",
+     "url": "https://w.pia.jp/t/yutori-tour2027/"
+    }
+   ],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "10fd0d169a0cf6df",
+   "title": "群馬で開催のLACCO TOWER 主催のロックフェス ビレッジマンズストア、THE BACK HORNら第1弾出演アーティストを発表",
+   "link": "https://news.nicovideo.jp/watch/nw20044954?news_ref=search_search",
+   "source": "ニコニコニュース",
+   "image": null,
+   "published": "2026-11-29T20:00:13+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "群馬で開催のLACCO TOWER 主催のロックフェス ビレッジマンズストア、THE BACK HORNら第1弾出演アーティストを発表 ニコニコニュース",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "fes",
+   "areas": [
+    "関東"
+   ],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "5899cc99aaf4d1fd",
+   "title": "20組のアーティストが出演！「LDH LIVE-EXPO 2026」編集版が来年2月に放送・配信決定",
+   "link": "https://natalie.mu/music/news/700209",
+   "source": "音楽ナタリー",
+   "image": null,
+   "published": "2026-11-29T20:00:00+09:00",
+   "provider": "feed",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "本日11月29日にWOWOWで生中継されたライブイベント「LDH LIVE-EXPO 2026 -PERFECT YEAR BEST-」の編集版が2027年2月にWOWOW / Leminoで放送および配信されることが決定した。",
+   "force_genre": "artist",
+   "genre": "artist",
+   "type": "kettei",
+   "areas": [
+    "配信"
+   ],
+   "oshi": [],
+   "dates": [
+    "2026-11-29"
+   ],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "2cd9f6f6bc992f33",
+   "title": "“自他称オルタナ好きへ”ボカロPイマニシ、シンガーソングライターとして活動開始。1st Album「humanoid」デジタルリリース。初のワンマンライブ開催決定。",
+   "link": "https://prtimes.jp/main/html/rd/p/000000031.000125209.html",
+   "source": "PR TIMES",
+   "image": "https://prcdn.freetls.fastly.net/release_image/125209/31/125209-31-78f064c2a40dcc6a49bc7cf5539fb79c-1713x1285.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+   "published": "2026-11-29T19:00:01+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "“自他称オルタナ好きへ”ボカロPイマニシ、シンガーソングライターとして活動開始。1st Album「humanoid」デジタルリリース。初のワンマンライブ開催決定。 PR TIMES",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "kettei",
+   "areas": [],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "c89cb4b0623a5b4f",
+   "title": "Mrs. GREEN APPLE「旅のしおり」兵庫版の配布＆CITY QUEST Hyogoが12月6日まで開催！ 3色コンプでメンバーの「ご当地THANK YOU VOICE」",
+   "link": "http://www.excite.co.jp/news/article/Nijimen_0000000000671400/",
+   "source": "Excite エキサイト",
+   "image": null,
+   "published": "2026-11-29T18:54:00+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "Mrs. GREEN APPLE「旅のしおり」兵庫版の配布＆CITY QUEST Hyogoが12月6日まで開催！ 3色コンプでメンバーの「ご当地THANK YOU VOICE」 Excite エキサイト",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "kettei",
+   "areas": [
+    "関西"
+   ],
+   "oshi": [
+    "Mrs. GREEN APPLE"
+   ],
+   "dates": [
+    "2026-12-06"
+   ],
+   "deadline": "2026-12-06",
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "ac855a41687bc2e6",
+   "title": "ラランド個人事務所「株式会社レモンジャム」設立5周年記念ライブ『レモンジャム 5周年Fes』＆初公開の舞台裏ドキュメントが2026年12月1日（火）夜8時より「ABEMA」にて独占配信決定！生田斗真、令和ロマン、東京ホテイソン、かが屋、礼賛ら豪華出演陣が集結",
+   "link": "https://www.scketto.com/news/202611292",
+   "source": "Scketto",
+   "image": "https://static.wixstatic.com/media/970895_0126ecd8204740b68096cb9b8f447489~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_90/970895_0126ecd8204740b68096cb9b8f447489~mv2.jpg",
+   "published": "2026-11-29T18:24:07+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "ラランド個人事務所「株式会社レモンジャム」設立5周年記念ライブ『レモンジャム 5周年Fes』＆初公開の舞台裏ドキュメントが2026年12月1日（火）夜8時より「ABEMA」にて独占配信決定！生田斗真、令和ロマン、東京ホテイソン、かが屋、礼賛ら豪華出演陣が集結 Scketto",
+   "force_genre": null,
+   "genre": "geinin",
+   "type": "fes",
+   "areas": [
+    "関東",
+    "配信"
+   ],
+   "oshi": [
+    "令和ロマン"
+   ],
+   "dates": [
+    "2026-12-01"
+   ],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "ec7f57a9e1057ac8",
+   "title": "射守矢雄（bloodthirsty butchers）と上原子友康（怒髪天）が故郷・北海道内を巡るツアー『ウタリ・トノト』、2027年春に開催決定",
+   "link": "https://rooftop1976.com/news/2026/11/29180000.php",
+   "source": "Rooftop",
+   "image": "https://rooftop1976.com/news/assets_c/2026/11/imoriya_kamiharako-thumb-1200xauto-346660.jpg",
+   "published": "2026-11-29T18:04:39+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "射守矢雄（bloodthirsty butchers）と上原子友康（怒髪天）が故郷・北海道内を巡るツアー『ウタリ・トノト』、2027年春に開催決定 Rooftop",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "kettei",
+   "areas": [
+    "北海道"
+   ],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "36d0dbb34df1e03d",
+   "title": "山下智久「DREAMING」ツアー横浜公演をWOWOWとLeminoで",
+   "link": "https://natalie.mu/music/news/700190",
+   "source": "音楽ナタリー",
+   "image": null,
+   "published": "2026-11-29T18:00:00+09:00",
+   "provider": "feed",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "山下智久のライブツアー「TOMOHISA YAMASHITA TOUR 2026 DREAMING」のうち神奈川・ぴあアリーナMM公演2日目の模様が2027年2月にWOWOWで放送・配信されることが決定した。",
+   "force_genre": "artist",
+   "genre": "artist",
+   "type": "kettei",
+   "areas": [
+    "関東",
+    "配信"
+   ],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "442e8f2dcf160676",
+   "title": "安藤なつが真冬に「なつフェス」開催、無理なくゆっくり楽しめるこたつゾーン（土禁）も（お笑いナタリー）",
+   "link": "https://natalie.mu/owarai/news/700195",
+   "source": "お笑いナタリー",
+   "image": null,
+   "published": "2026-11-29T18:00:00+09:00",
+   "provider": "feed",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "メイプル超合金・安藤なつによるオールナイトイベント「安藤なつ presets なつフェス 2027 vol.1/5」が1月29日（金）に下北沢のライブハウス、BASEMENTBARとTHREEで開催される。",
+   "force_genre": "geinin",
+   "genre": "geinin",
+   "type": "fes",
+   "areas": [
+    "関東"
+   ],
+   "oshi": [],
+   "dates": [
+    "2027-01-05",
+    "2027-01-29"
+   ],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "f675d987c096034f",
+   "title": "ラランド「レモンジャム 5周年Fes」ABEMAで独占配信、舞台裏も",
+   "link": "https://natalie.mu/owarai/news/700177",
+   "source": "お笑いナタリー",
+   "image": null,
+   "published": "2026-11-29T18:00:00+09:00",
+   "provider": "feed",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "ラランドの個人事務所「株式会社レモンジャム」の設立5周年を記念したイベント「レモンジャム 5周年Fes」および舞台裏ドキュメントが12月1日（火）20時よりABEMAで独占配信される。",
+   "force_genre": "geinin",
+   "genre": "geinin",
+   "type": "fes",
+   "areas": [
+    "配信"
+   ],
+   "oshi": [],
+   "dates": [
+    "2026-12-01"
+   ],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "43c6b00229842944",
+   "title": "STARTOカウコンのMCは櫻井翔 出演者はNEWS、キスマイ、中島健人、ふぉ～ゆ～、KEY TO LITら13組",
+   "link": "https://natalie.mu/music/news/700185",
+   "source": "音楽ナタリー",
+   "image": null,
+   "published": "2026-11-29T17:00:00+09:00",
+   "provider": "feed",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "STARTO ENTERTAINMENT所属アーティストが集結する年末のカウントダウンコンサート「COUNTDOWN CONCERT 2026-2027 STARTO to WORLD」の出演アーティスト13組とMCが発表された。",
+   "force_genre": "artist",
+   "genre": "artist",
+   "type": "fes",
+   "areas": [],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "8f11d7c328f32bd0",
+   "title": "飯能の森で大人のクリスマス。キャンプ場で楽しむ一夜限りの焚き火バー。「はんのう里山焚火フェス」大抽選会！豪華景品のお知らせ！",
+   "link": "https://prtimes.jp/main/html/rd/p/000000006.000115432.html",
+   "source": "PR TIMES",
+   "image": "https://prcdn.freetls.fastly.net/release_image/115432/6/115432-6-dcd6ee51ff9329f471c3c82fb14fa329-1376x768.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+   "published": "2026-11-29T16:15:20+09:00",
+   "provider": "prtimes",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "[喜多川キャンピングベース] [画像1: https://prcdn.freetls.fastly.net/release_image/115432/6/115432-6-dcd6ee51ff9329f471c3c82fb14fa329-1376x768.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "moushikomi",
+   "areas": [],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "d4593f4cb4e79d5f",
+   "title": "タイの人気アーティストNuNew（ヌニュー）、待望の日本初単独公演決定！2027年2月開催！",
+   "link": "https://x-bomberth.com/20261129nunew/",
+   "source": "タイニュース・クロスボンバー",
+   "image": "https://x-bomberth.com/wp-content/uploads/2026/11/s-sdafdsa-1.jpg",
+   "published": "2026-11-29T15:21:47+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "タイの人気アーティストNuNew（ヌニュー）、待望の日本初単独公演決定！2027年2月開催！ タイニュース・クロスボンバー",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "kettei",
+   "areas": [],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "bd1b2e2e77aa3934",
+   "title": "恋愛ソングを歌わないシンガーソングライター・叶芽フウカ、自身最大規模のワンマンライブ開催決定【コメントあり】",
+   "link": "https://spice.eplus.jp/articles/350790",
+   "source": "エンタメ特化型情報メディア スパイス",
+   "image": null,
+   "published": "2026-11-29T15:00:00+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "恋愛ソングを歌わないシンガーソングライター・叶芽フウカ、自身最大規模のワンマンライブ開催決定【コメントあり】 エンタメ特化型情報メディア スパイス",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "kettei",
+   "areas": [],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "a4e184acde812984",
+   "title": "「フィーリンきっちん」今週のゲストは藤井隆 マユリカ中谷が似顔絵を披露",
+   "link": "https://natalie.mu/owarai/news/700077",
+   "source": "お笑いナタリー",
+   "image": null,
+   "published": "2026-11-29T13:00:00+09:00",
+   "provider": "feed",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "「滝沢カレン＆和田明日香のフィーリンきっちん」（TBS）に11月30日（月）放送回より「今週のゲスト」として藤井隆、「週替わりアシスタント」としてマユリカ中谷が出演する。今週のMCは滝沢カレン。出演者たちは週ごとのテーマ食材とゲストの自宅にある冷蔵庫の中身から着想を得て、MC独自の感性とフィーリングで料理を作り上げていく。",
+   "force_genre": "geinin",
+   "genre": "geinin",
+   "type": "report",
+   "areas": [],
+   "oshi": [],
+   "dates": [
+    "2026-11-30"
+   ],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "37d7ea66844953ba",
+   "title": "coldrain、47都道府県ツアー第4弾として東北6県で開催決定! アルバム ...",
+   "link": "https://www.msn.com/ja-jp/entertainment/%E5%85%A8%E8%88%AC/coldrain-47%E9%83%BD%E9%81%93%E5%BA%9C%E7%9C%8C%E3%83%84%E3%82%A2%E3%83%BC%E7%AC%AC4%E5%BC%BE%E3%81%A8%E3%81%97%E3%81%A6%E6%9D%B1%E5%8C%976%E7%9C%8C%E3%81%A7%E9%96%8B%E5%82%AC%E6%B1%BA%E5%AE%9A-%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%83%84%E3%82%A2%E3%83%BC%E4%B8%AD%E3%81%AB%E7%99%BA%E8%A1%A8/ar-AA2it6Wv",
+   "source": "THE FIRST TIMES on MSN",
+   "image": null,
+   "published": "2026-11-29T12:00:58+09:00",
+   "provider": "bing",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "coldrainが、2027年の47都道府県ツアーを東北エリアで開催することを発表した。 ■東北エリアのゲストアクトはKOTORI、FALLING ASLEEP、See You Smileと、スタイルの異なる3組を迎え開催！ 約4年ぶりとなる8thフルアルバム『OPTIMIZE = OPTDEMISE』を2026年9月にリリース。そんな『OPTIMIZE ...",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "fes",
+   "areas": [
+    "東北"
+   ],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
   {
    "id": "be81881334f2b0e1",
    "title": "「Winter Special Live at UNIVERSAL STUDIOS JAPAN」本日開催 世界が注目の次世代ガールズグループHearts2Heartsが、熱狂ライブでパーク初登場！",
@@ -202,6 +618,61 @@
    "apply_checked": true
   },
   {
+   "id": "8953c0fed5aabbb4",
+   "title": "yutori、KT Zepp Yokohama含む\"yutori ONEMAN TOUR 2027\"来年3月開催決定",
+   "link": "https://skream.jp/news/2026/11/yutori_oneman_tour_2027.php",
+   "source": "Skream!",
+   "image": "https://skream.jp/news/2026/11/29/images/8_yutori_%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%E5%86%99%E7%9C%9F.jpg",
+   "published": "2026-11-29T07:31:00+09:00",
+   "provider": "bing",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "yutoriが、来年2027年3月に\"yutori ONEMAN TOUR 2027\"を開催することを発表した。 ツアーは、3月14日の愛知 ボトムラインを皮切りに、3月19日GORILLA HALL OSAKA、そしてツアー・ファイナルは3月20日にKT Zepp Yokohamaで開催する。",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "kettei",
+   "areas": [
+    "東海"
+   ],
+   "oshi": [],
+   "dates": [
+    "2027-03-14",
+    "2027-03-19",
+    "2027-03-20"
+   ],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "57e1a0e79749c740",
+   "title": "coldrain、47都道府県ツアー第4弾\"TOHOKU / 47 TOUR 2027\"開催決定！ゲスト ...",
+   "link": "https://gekirock.com/news/2026/11/coldrain_tohoku_47_tour_2027.php",
+   "source": "激ロック",
+   "image": "https://gekirock.com/news/2026/11/29/images/coldrain_OPOP_MAIN_by%20Yusuke%20Yamatani.jpg",
+   "published": "2026-11-29T07:00:00+09:00",
+   "provider": "bing",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "coldrainが、来年2027年の47都道府県ツアーを東北エリアで開催することが決定した！ \"47 TOUR\"と題したこのシリーズは、いわゆる47都道府県を一気に駆け巡る従来の形式とは異なり、エリアごとに開催する独自のスタイルで2024年にスタート。九州、北海道、四国と3度の開催を重ね、第4弾となる2027年は東北6県を巡る。 ゲスト・アクトとして、宮城／岩手公演には KOTORI 、秋田／青森 ...",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "fes",
+   "areas": [
+    "北海道",
+    "東北",
+    "中国・四国",
+    "九州・沖縄"
+   ],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
    "id": "aa19ab007b8bf780",
    "title": "英人気歌手エド・シーラン、パレスチナ発言で米国ツアーが大揺れに",
    "link": "https://agora-web.jp/archives/261128145041.html",
@@ -275,6 +746,32 @@
    "dates": [
     "2027-02-11"
    ],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "154dbeadcc138b40",
+   "title": "『ROCK IN JAPAN FESTIVAL 2026』ライブ映像の配信タイムテーブル公開 XG、Vaundy、バンプ、超特急、M!LK、ずとまよ、HANAら4日間のステージをYouTubeで配信",
+   "link": "https://www.sanyonews.jp/article/2020129?rct=oricon",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/9/8/5/9/9859c83ea84f2f9071242175eaf2c7a7_1.jpg",
+   "published": "2026-11-29T05:05:52+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "『ROCK IN JAPAN FESTIVAL 2026』ライブ映像の配信タイムテーブル公開 XG、Vaundy、バンプ、超特急、M!LK、ずとまよ、HANAら4日間のステージをYouTubeで配信 山陽新聞",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "fes",
+   "areas": [
+    "配信"
+   ],
+   "oshi": [
+    "Vaundy"
+   ],
+   "dates": [],
    "deadline": null,
    "sale_start": null,
    "apply": [],
@@ -396,6 +893,28 @@
    "apply_checked": true
   },
   {
+   "id": "bbd205db38213a7a",
+   "title": "さとう。、ニューアルバム『漂う祈りは、潜水艇』リリース＆自身最大規模のホールワンマン開催",
+   "link": "https://tvfan.kyodo.co.jp/music/news-music/1532489",
+   "source": "エンタメOVO",
+   "image": "https://d39t9tn4y25mgl.cloudfront.net/wp-content/uploads/2026/11/kyd_1532489_500x_image.jpg",
+   "published": "2026-11-28T22:40:00+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "さとう。、ニューアルバム『漂う祈りは、潜水艇』リリース＆自身最大規模のホールワンマン開催 エンタメOVO",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "kettei",
+   "areas": [],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
    "id": "1c1053bcc9e26c4e",
    "title": "Uru、ツアー【tone】ライブ映像ダイジェスト公開 新曲「それなのに」×ドラマ『あにいもうと』コラボMVも",
    "link": "https://tvfan.kyodo.co.jp/music/news-music/1532486",
@@ -434,7 +953,9 @@
     "配信"
    ],
    "oshi": [],
-   "dates": [],
+   "dates": [
+    "2026-11-29"
+   ],
    "deadline": null,
    "sale_start": null,
    "apply": [],
@@ -763,7 +1284,9 @@
    "type": "kettei",
    "areas": [],
    "oshi": [],
-   "dates": [],
+   "dates": [
+    "2026-11-28"
+   ],
    "deadline": null,
    "sale_start": null,
    "apply": [],
@@ -832,6 +1355,28 @@
      "url": "https://l-tike.com/gagagasp/"
     }
    ],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "a3a595d11241774c",
+   "title": "KEY TO LIT、ミュージックステーションSUPER LIVE 2026にクリスマス出演決定を発表",
+   "link": "https://t.co/m5R5uFyLbO",
+   "source": "Howl.Link",
+   "image": null,
+   "published": "2026-11-28T18:57:51+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "KEY TO LIT、ミュージックステーションSUPER LIVE 2026にクリスマス出演決定を発表 Howl.Link",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "fes",
+   "areas": [],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
    "image_checked": true,
    "apply_checked": true
   },
@@ -1009,6 +1554,30 @@
    "apply_checked": true
   },
   {
+   "id": "2652a4328d60d5b6",
+   "title": "あいみょん 10th anniversary LIVE 2026「、、、」(てんてんてん)IN 阪神甲子園球場 セットリストまとめ",
+   "link": "https://motoryokoblog.com/?p=16397",
+   "source": "もとりょこblog -",
+   "image": "https://motoryokoblog.com/wp-content/uploads/2026/09/aimyon_16397_fv.png",
+   "published": "2026-11-28T15:41:43+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "あいみょん 10th anniversary LIVE 2026「、、、」(てんてんてん)IN 阪神甲子園球場 セットリストまとめ もとりょこblog -",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "sonota",
+   "areas": [],
+   "oshi": [
+    "あいみょん"
+   ],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
    "id": "257fceb01a53f561",
    "title": "【あいみょん セトリ】 10th anniversary LIVE 2026「、、、」(てんてんてん)IN 阪神甲子園球場 セットリストまとめ",
    "link": "https://motoryokoblog.com/?p=64887",
@@ -1075,6 +1644,33 @@
    "oshi": [],
    "dates": [
     "2027-01-08"
+   ],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "1c105e200fa9de31",
+   "title": "ラルク35周年ツアーに追加公演！35年目のL'Arc-en-Cielは、まだまだ ...",
+   "link": "https://note.com/hagmetats/n/n127c45160336",
+   "source": "note",
+   "image": "https://assets.st-note.com/production/uploads/images/341997806/rectangle_large_type_2_5298ae44d1e864c4e5fba8609d52192a.png?fit=bounds&quality=85&width=1280",
+   "published": "2026-11-28T14:06:00+09:00",
+   "provider": "bing",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "2026年11月28日。 L'Arc-en-Cielの35周年ツアーに、追加公演が発表されました！ 今回発表されたのは、台湾・台北とインドネシア・ジャカルタでの海外公演。 35周年という大きな節目を迎えたラルクが、さらに世界へと歩みを進めます。 追加公演の詳細 今回発表された追加公演は、以下の3公演です。 2027年3月6日（土）：台湾・台北 2027年3月7日（日）：台湾・台北 2027年3月2 ...",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "kettei",
+   "areas": [],
+   "oshi": [],
+   "dates": [
+    "2026-11-28",
+    "2027-03-06",
+    "2027-03-07",
+    "2027-03-02"
    ],
    "deadline": null,
    "sale_start": null,
@@ -1212,6 +1808,28 @@
    "provider": "google",
    "added": "2026-11-29T02:30:18+09:00",
    "summary": "偽の音楽フェス情報がネットに 大物アーティストの名並ぶ チケット4万5000円以上 テレ朝NEWS",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "fes",
+   "areas": [],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "57f20815bee9b5e4",
+   "title": "【画像まとめ】偽の音楽フェス情報がネットに 大物アーティストの名並ぶ チケット4万5000円以上",
+   "link": "https://news.tv-asahi.co.jp/news_society/articles/photos/900205435.html",
+   "source": "テレ朝NEWS",
+   "image": "https://news.tv-asahi.co.jp/articles_img/900205435_1920.jpg",
+   "published": "2026-11-28T12:56:00+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "【画像まとめ】偽の音楽フェス情報がネットに 大物アーティストの名並ぶ チケット4万5000円以上 テレ朝NEWS",
    "force_genre": null,
    "genre": "artist",
    "type": "fes",
@@ -1402,7 +2020,7 @@
   },
   {
    "id": "35bf9aa31890d803",
-   "title": "9番街レトロ＆フースーヤのツーマンライブ、東京で初開催「めっちゃ笑かすマン」",
+   "title": "9番街レトロ＆フースーヤのツーマンライブ、東京で初開催「めっちゃ笑かすマン」（お笑いナタリー）",
    "link": "https://natalie.mu/owarai/news/700090",
    "source": "お笑いナタリー",
    "image": null,
@@ -1466,6 +2084,30 @@
    "type": "kettei",
    "areas": [
     "配信"
+   ],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "9c872fd588db713d",
+   "title": "福山雅治、ライブ映像作品『月と龍』2027年2月発売！長崎ライブフィルム＆最新ドーム公演を完全収録！",
+   "link": "https://popscene.jp/news/062394",
+   "source": "POPSCENE - ポップシーン",
+   "image": "https://popscene.jp/img/KV20261128.jpeg",
+   "published": "2026-11-28T12:00:00+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "福山雅治、ライブ映像作品『月と龍』2027年2月発売！長崎ライブフィルム＆最新ドーム公演を完全収録！ POPSCENE - ポップシーン",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "kettei",
+   "areas": [
+    "九州・沖縄"
    ],
    "oshi": [],
    "dates": [],
@@ -3624,6 +4266,30 @@
    "apply_checked": true
   },
   {
+   "id": "f2c703349358fd89",
+   "title": "SAKURA (宮脇咲良)所属 K-POP人気ガールズアイドルグループ LE SSERAFIM (ルセラフィム)、初の京セラドーム大阪公演がABEMAで国内独占・無料生中継決定",
+   "link": "https://kanstarpress.com/?p=209233",
+   "source": "韓スタ！",
+   "image": "https://i0.wp.com/kanstarpress.com/wp-content/uploads/2026/11/2026-LE-SSERAFIM-TOUR-PUREFLOW-IN-KYOCERA-DOME-OSAKA-1-2.webp?fit=1200%2C675&ssl=1",
+   "published": "2026-11-27T17:49:53+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "SAKURA (宮脇咲良)所属 K-POP人気ガールズアイドルグループ LE SSERAFIM (ルセラフィム)、初の京セラドーム大阪公演がABEMAで国内独占・無料生中継決定 韓スタ！",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "kettei",
+   "areas": [
+    "関西"
+   ],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
    "id": "a1e6831653e44975",
    "title": "デビュー35周年Original Love、初の武道館ワンマンで繰り広げた白熱のソウルショウ（ライブレポート）",
    "link": "https://natalie.mu/music/news/699775",
@@ -3644,6 +4310,33 @@
    "deadline": null,
    "sale_start": null,
    "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "d841df563c3160d9",
+   "title": "ABEMA PPVチケット販売スタート!! Girls² LIVE TOUR 2026 -Seven Blooms Beyond- \"Christmas Special\" 開催！",
+   "link": "https://www.ldh.co.jp/news/detail.php?lang=jpn&site=Egirls&newsid=0000055075",
+   "source": "LDH",
+   "image": "https://www.ldh.co.jp/image/common/share_news.png",
+   "published": "2026-11-27T17:00:00+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "ABEMA PPVチケット販売スタート!! Girls² LIVE TOUR 2026 -Seven Blooms Beyond- \"Christmas Special\" 開催！ LDH",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "kettei",
+   "areas": [],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [
+    {
+     "site": "ローチケ",
+     "url": "https://l-tike.com/ldh/"
+    }
+   ],
    "image_checked": true,
    "apply_checked": true
   },
@@ -4132,6 +4825,30 @@
    "dates": [
     "2027-03-10"
    ],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "de2e7a3eb540ec1e",
+   "title": "≪Mrs. GREEN APPLE Ringo Jam Tour “SHADOWS”≫",
+   "link": "https://mrsgreenapple.com/special_site/shadows/detail/394",
+   "source": "Mrs. GREEN APPLE OFFICIAL SITE",
+   "image": "https://mrsgreenapple.com/static/mga/feature/shadows_bk5ec6cn/ogp.png",
+   "published": "2026-11-27T12:05:19+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "≪Mrs. GREEN APPLE Ringo Jam Tour “SHADOWS”≫ Mrs. GREEN APPLE OFFICIAL SITE",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "sonota",
+   "areas": [],
+   "oshi": [
+    "Mrs. GREEN APPLE"
+   ],
+   "dates": [],
    "deadline": null,
    "sale_start": null,
    "apply": [],
@@ -4871,7 +5588,7 @@
   },
   {
    "id": "fe10dede0f557daa",
-   "title": "SCANDAL、相次ぐ公演中止 全国ツアーの静岡公演も中止を発表 ドラム・RINAの回復状況見極め（スポニチアネックス）",
+   "title": "SCANDAL、相次ぐ公演中止 全国ツアーの静岡公演も中止を発表 ドラム・RINAの回復状況見極め (2026年11月27日掲載)",
    "link": "https://www.msn.com/ja-jp/news/other/scandal-%E7%9B%B8%E6%AC%A1%E3%81%90%E5%85%AC%E6%BC%94%E4%B8%AD%E6%AD%A2-%E5%85%A8%E5%9B%BD%E3%83%84%E3%82%A2%E3%83%BC%E3%81%AE%E9%9D%99%E5%B2%A1%E5%85%AC%E6%BC%94%E3%82%82%E4%B8%AD%E6%AD%A2%E3%82%92%E7%99%BA%E8%A1%A8-%E3%83%89%E3%83%A9%E3%83%A0-rina%E3%81%AE%E5%9B%9E%E5%BE%A9%E7%8A%B6%E6%B3%81%E8%A6%8B%E6%A5%B5%E3%82%81/ar-AA2ikMPZ",
    "source": "スポニチ on MSN",
    "image": null,
@@ -5778,7 +6495,7 @@
   },
   {
    "id": "3836510dcede9b0d",
-   "title": "LE SSERAFIM、初の京セラドーム大阪公演ファイナル、12月20日（日）16 ...",
+   "title": "LE SSERAFIM、初の京セラドーム大阪公演ファイナル、12月20日（日）16時よりABEMAで国内独占・無料生中継決定",
    "link": "https://mdpr.jp/k-enta/detail/4883693",
    "source": "モデルプレス",
    "image": null,
@@ -6401,6 +7118,30 @@
     "Mrs. GREEN APPLE"
    ],
    "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "376671ebaef9d752",
+   "title": "komsume初のフルアルバム『天下壱品』2月10日リリース！リリースツアーも決定",
+   "link": "https://e.usen.com/news/news-release/komsume210.html",
+   "source": "USENの音楽情報サイト",
+   "image": "https://e.usen.com/image/d1f20fea6bab827e6bece72a1173eca092d4af0b.jpg",
+   "published": "2026-11-26T15:48:35+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "komsume初のフルアルバム『天下壱品』2月10日リリース！リリースツアーも決定 USENの音楽情報サイト",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "kettei",
+   "areas": [],
+   "oshi": [],
+   "dates": [
+    "2027-02-10"
+   ],
    "deadline": null,
    "sale_start": null,
    "apply": [],
@@ -7208,6 +7949,30 @@
    "apply_checked": true
   },
   {
+   "id": "79d4d955747b80b1",
+   "title": "Official髭男dism「OFFICIAL HIGE DANDISM LIVE at STADIUM 2025」TOWER PLUS+発行 ライブ映像の見どころを伝える特別レビューを掲載",
+   "link": "https://mikiki.tokyo.jp/articles/-/45452",
+   "source": "Mikiki by TOWER RECORDS",
+   "image": "https://mikiki.ismcdn.jp/mwimgs/4/b/-/img_4bb5b8bca883615c573a11e43d56e181537816.jpg",
+   "published": "2026-11-26T07:20:29+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "Official髭男dism「OFFICIAL HIGE DANDISM LIVE at STADIUM 2025」TOWER PLUS+発行 ライブ映像の見どころを伝える特別レビューを掲載 Mikiki by TOWER RECORDS",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "sonota",
+   "areas": [],
+   "oshi": [
+    "Official髭男dism"
+   ],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
    "id": "2241fe373fd7bc8b",
    "title": "大阪の年末音楽フェス『レディクレ』詳細＆第1弾アーティスト発表…一挙36組【一覧】",
    "link": "https://www.sanyonews.jp/article/1990864",
@@ -7280,7 +8045,7 @@
   },
   {
    "id": "fc64776517000f47",
-   "title": "MAZZEL、チケット全公演即完売の初アリーナツアー映像作品化決定 – 画像一覧（1/1）",
+   "title": "MAZZEL、チケット全公演即完売の初アリーナツアー映像作品化決定（THE FIRST TIMES）",
    "link": "https://news.yahoo.co.jp/articles/ff7233c127b51c1bf70d17bc1600955059ada273",
    "source": "Yahoo!ニュース",
    "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261126-00000011-mnet-000-1-view.jpg?exp=10800",
@@ -8765,6 +9530,30 @@
    "dates": [
     "2027-04-29",
     "2026-11-25"
+   ],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "12eafd6b8a1551fa",
+   "title": "【YUGEN Gallery FUKUOKA】新春を祝うグループ展を2027年1月15日（金）より開催。会期中にはワークショップなどイベントも予定！",
+   "link": "https://prtimes.jp/main/html/rd/p/000000660.000074187.html",
+   "source": "PR TIMES",
+   "image": "https://prcdn.freetls.fastly.net/release_image/74187/660/74187-660-611990a28a4c0e5a918fdf06e8c1f6e2-1280x670.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+   "published": "2026-11-25T13:40:46+09:00",
+   "provider": "prtimes",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "[株式会社ジーン] [画像1: https://prcdn.freetls.fastly.net/release_image/74187/660/74187-660-611990a28a4c0e5a918fdf06e8c1f6e2-1280x670.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "kettei",
+   "areas": [],
+   "oshi": [],
+   "dates": [
+    "2027-01-15"
    ],
    "deadline": null,
    "sale_start": null,
@@ -10639,6 +11428,28 @@
    "apply_checked": true
   },
   {
+   "id": "897fcba845ca04bc",
+   "title": "GENERATIONS、ライブ総動員300万人突破で15周年イヤー開幕！Saucy Dog・CUTIE STREET・[Alexandros]との対バン＆アリーナツアー決定",
+   "link": "https://www.wws-channel.com/music2/683184.html/attachment/01_5-275?pg=683184&mv",
+   "source": "WWSチャンネル",
+   "image": "https://pub-6e6736ba37d64d4aa5ae63b074884090.r2.dev/2026/11/0bsKaA73-01_5.jpg",
+   "published": "2026-11-24T18:00:00+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "GENERATIONS、ライブ総動員300万人突破で15周年イヤー開幕！Saucy Dog・CUTIE STREET・[Alexandros]との対バン＆アリーナツアー決定 WWSチャンネル",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "kettei",
+   "areas": [],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
    "id": "ea2c622188a13da4",
    "title": "AMPTAKxCOLORS、福岡でホールツアー完走 「夢をかなえる瞬間、一緒に迎えて」と決意",
    "link": "https://topics.smt.docomo.ne.jp/amp/article/sanspo/entertainment/sanspo-_entertainment_geino_6S7MXSHLTFM7XH3IF6QFFJGNBI",
@@ -11048,6 +11859,28 @@
    "apply_checked": true
   },
   {
+   "id": "1bae9a8b1164e752",
+   "title": "【お知らせ】KATSEYE: THE WILDWORLD TOUR 日本公演 E",
+   "link": "https://weverse.io/katseye/notice/40505?hl=ja",
+   "source": "Weverse",
+   "image": null,
+   "published": "2026-11-24T14:48:57+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "【お知らせ】KATSEYE: THE WILDWORLD TOUR 日本公演 E Weverse",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "kettei",
+   "areas": [],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
    "id": "20aa9bd7022cb987",
    "title": "RADWIMPS × BUMP OF CHICKEN セトリ | 20th ANNIVERSARY LIVE TOUR",
    "link": "https://motoryokoblog.com/?p=4835",
@@ -11184,6 +12017,30 @@
    "type": "kettei",
    "areas": [
     "関東"
+   ],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "9fa47552ea7c7765",
+   "title": "たくろう「まさか本当に会えるとは…」“Googleのジェームズ”とついに対面！！【M-1感情爆発展】大阪で開催スタート！",
+   "link": "https://abc-magazine.asahi.co.jp/post-93500/",
+   "source": "ABCマガジン",
+   "image": "https://abc-magazine.asahi.co.jp/wp-content/uploads/2026/11/3c601911bec1fbda963497553f5392ac.jpg",
+   "published": "2026-11-24T13:05:04+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "たくろう「まさか本当に会えるとは…」“Googleのジェームズ”とついに対面！！【M-1感情爆発展】大阪で開催スタート！ ABCマガジン",
+   "force_genre": null,
+   "genre": "geinin",
+   "type": "kettei",
+   "areas": [
+    "関西"
    ],
    "oshi": [],
    "dates": [],
@@ -11878,6 +12735,28 @@
    "provider": "google",
    "added": "2026-11-24T14:18:29+09:00",
    "summary": "りくりゅうプロデュースの全国ツアーへ「ペアの素晴らしさと感謝の思いをお届けしたい」 サンスポ",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "kettei",
+   "areas": [],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "feaaf5dc296687e2",
+   "title": "りくりゅうがプロデュースの全国ツアー開催 引退後も週５でトレーニング「現役と同じようなスピード、技ができれば」",
+   "link": "https://topics.smt.docomo.ne.jp/article/dailysports/sports/20261124049",
+   "source": "ｄメニューニュース",
+   "image": "https://img.topics.smt.news.goo.ne.jp/picture/dailysports/m_20261124049.jpg",
+   "published": "2026-11-24T10:35:00+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "りくりゅうがプロデュースの全国ツアー開催 引退後も週５でトレーニング「現役と同じようなスピード、技ができれば」 ｄメニューニュース",
    "force_genre": null,
    "genre": "artist",
    "type": "kettei",
@@ -13333,7 +14212,7 @@
   },
   {
    "id": "340b68ed3714388f",
-   "title": "TOMOO、2027年春に弾き語りミニアルバムリリース決定！さらに全国弾き語りツアー開催を発表！ファイナルは日本武道館！",
+   "title": "TOMOO、2027年春に弾き語りミニアルバムリリース決定！さらに、全国弾き語りツアー『TOMOO 弾き語りツアー 2027 \"HERE RIVER HEAR\"』開催を発表！ツアーファイナルは2度目の日本武道館！ - ニュース",
    "link": "https://popscene.jp/news/062345",
    "source": "POPSCENE - ポップシーン",
    "image": "https://popscene.jp/img/TOMOO20260727.jpeg",
@@ -13625,6 +14504,30 @@
    "apply_checked": true
   },
   {
+   "id": "52afe4f23a8ff468",
+   "title": "「福井ライブA」お笑いSHOW～ボクらはマサにヒーローだ！～",
+   "link": "https://fupo.jp/event/bokura_show/",
+   "source": "ふーぽ",
+   "image": "https://fupo.jp/wp-content/uploads/2026/09/0913191258_raibua_o_ishow_bokurahamasanihi_ro_da.jpg",
+   "published": "2026-11-23T17:00:00+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "「福井ライブA」お笑いSHOW～ボクらはマサにヒーローだ！～ ふーぽ",
+   "force_genre": null,
+   "genre": "geinin",
+   "type": "sonota",
+   "areas": [
+    "北陸・甲信越"
+   ],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
    "id": "4712c19f9f4cff40",
    "title": "Original Loveデビュー35周年を記念した日本武道館公演を、WOWOWで2027年1月に放送・配信決定！スカパラ ホーンセクション、長岡亮介、PUNPEE、TEAM SURPRISEらが集結",
    "link": "https://prtimes.jp/main/html/rd/p/000009022.000001355.html",
@@ -13662,6 +14565,28 @@
    "force_genre": null,
    "genre": "artist",
    "type": "fes",
+   "areas": [],
+   "oshi": [],
+   "dates": [],
+   "deadline": null,
+   "sale_start": null,
+   "apply": [],
+   "image_checked": true,
+   "apply_checked": true
+  },
+  {
+   "id": "fdc234e17538e425",
+   "title": "CANDY TUNE村川緋杏 体調不良続く 全国ツアーは計6公演を欠席 心配の声「ゆっくり休んで」",
+   "link": "https://www.sponichi.co.jp/entertainment/news/2026/11/23/kiji/20261123s00041000200000c.html",
+   "source": "スポニチ Sponichi Annex",
+   "image": "https://www.sponichi.co.jp/entertainment/news/2026/11/06/jpeg/20261106s10041000187000p_view.webp",
+   "published": "2026-11-23T16:09:00+09:00",
+   "provider": "google",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "CANDY TUNE村川緋杏 体調不良続く 全国ツアーは計6公演を欠席 心配の声「ゆっくり休んで」 スポニチ Sponichi Annex",
+   "force_genre": null,
+   "genre": "artist",
+   "type": "kettei",
    "areas": [],
    "oshi": [],
    "dates": [],
@@ -14026,973 +14951,31 @@
    "apply_checked": true
   },
   {
-   "id": "0453922343208808",
-   "title": "SUGARLUNG、2027年7月に結成10周年のワンマンライブ決定＆1月には対バンイベントも開催（SPICE）",
-   "link": "https://spice.eplus.jp/articles/350573",
-   "source": "SPICE（スパイス）",
-   "image": null,
-   "published": "2026-11-23T13:00:00+09:00",
+   "id": "1007c7ab7cd0a700",
+   "title": "めておら初の全国ライブツアー『Meteorites 1st Live Tour ASTERISK*』公演詳細が解禁！5都市15公演の日程とFC最速先行の内容をチェック",
+   "link": "https://nijimen.kusuguru.co.jp/topics/665357",
+   "source": "にじめん",
+   "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/add4d7438e34439b954546ff13d638a7.jpg",
+   "published": "2026-11-23T13:02:00+09:00",
    "provider": "bing",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "ロックバンド・SUGARLUNGが、結成10周年を迎える2027年7月に渋谷・WWWにてワンマンライブ『SUGARLUNG 10th ANNIVERSARY ONE-MAN LIVE “whatever （Remains）”』を開催することを発表した。",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [
-    "関東"
-   ],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "bffbcaa1fac5bdfb",
-   "title": "IU、韓国人女性ソロ歌手初の東京ドーム単独公演決定！ 2027年４月７・８日に開催、ワールドツアーの日程発表",
-   "link": "https://www.kpopmonster.jp/?p=179240",
-   "source": "KPOP monster",
-   "image": "https://www.kpopmonster.jp/wp-content/uploads/2026/11/iu.webp",
-   "published": "2026-11-23T12:59:12+09:00",
-   "provider": "google",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "IU、韓国人女性ソロ歌手初の東京ドーム単独公演決定！ 2027年４月７・８日に開催、ワールドツアーの日程発表 KPOP monster",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [
-    "関東"
-   ],
-   "oshi": [],
-   "dates": [
-    "2027-04-07"
-   ],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "09e8f3534091ae0e",
-   "title": "SEVENTEEN ジョンハン＆ジョシュア、日本で追加公演が決定！2027年1月にKアリーナ横浜で開催 (Kstyle)",
-   "link": "https://kstyle.com/article.ksn?articleNo=2286758",
-   "source": "Kstyle",
-   "image": "https://cdn.livedoor.jp/kstyle/ebbf233df6d9e2bf3545aadb99b36e4b_WI.jpg",
-   "published": "2026-11-23T12:44:48+09:00",
-   "provider": "google",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "SEVENTEEN ジョンハン＆ジョシュア、日本で追加公演が決定！2027年1月にKアリーナ横浜で開催 Kstyle",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [
-    "関東"
-   ],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "ad50c54dc2e9a423",
-   "title": "Mr.Children、2027年ドーム＆スタジアムツアー発表 6会場12公演の日程とFC先行",
-   "link": "https://mediadogs.jp/2026/11/23/mrchildren-dome-stadium-tour-2027/",
-   "source": "https://mediadogs.jp/",
-   "image": "https://mediadogs.jp/wp-content/uploads/2026/11/mrchildren-dome-stadium-tour-2027-eyecatch.webp",
-   "published": "2026-11-23T12:40:53+09:00",
-   "provider": "google",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "Mr.Children、2027年ドーム＆スタジアムツアー発表 6会場12公演の日程とFC先行 https://mediadogs.jp/",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "moushikomi",
-   "areas": [],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "58e09270add31505",
-   "title": "MISS MERCY、グループ初のライブツアーを大阪、愛知、神奈川で開催決定",
-   "link": "https://www.msn.com/ja-jp/entertainment/%E5%85%A8%E8%88%AC/miss-mercy-%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E5%88%9D%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%96%E3%83%84%E3%82%A2%E3%83%BC%E3%82%92%E5%A4%A7%E9%98%AA-%E6%84%9B%E7%9F%A5-%E7%A5%9E%E5%A5%88%E5%B7%9D%E3%81%A7%E9%96%8B%E5%82%AC%E6%B1%BA%E5%AE%9A/ar-AA2i27pR",
-   "source": "Billboard JAPAN on MSN",
-   "image": null,
-   "published": "2026-11-23T12:32:35+09:00",
-   "provider": "bing",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "スターダストプロモーション所属の7人組ダンスボーカルグループ、MISS MERCYが、11月23日に開催したメジャーデビュー・ワンマンライブで、グループ初となる大阪、愛知、神奈川の3か所を巡るライブツアーの開催を発表した。",
+   "added": "2026-11-29T20:52:29+09:00",
+   "summary": "2.5次元歌い手アイドルグループ「めておら-Meteorites-」が8月10日に開催を発表していた初の全国ライブツアーについて、タイトル『Meteorites1stLiveTourASTERISK*』と公演詳細が11月21日に公開されました！2027年3月24日(水)の大阪公演を皮切りに、東京・ ...",
    "force_genre": null,
    "genre": "artist",
    "type": "kettei",
    "areas": [
     "関東",
-    "東海",
     "関西"
    ],
    "oshi": [],
    "dates": [
-    "2026-11-23"
+    "2027-08-10",
+    "2026-11-21",
+    "2027-03-24"
    ],
    "deadline": null,
    "sale_start": null,
    "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "6b5c5f7bcaf9a311",
-   "title": "SEVENTEENジョンハンとジョシュアのユニットJxJ、Kアリーナ横浜で追加公演",
-   "link": "https://natalie.mu/music/news/699238",
-   "source": "音楽ナタリー",
-   "image": null,
-   "published": "2026-11-23T12:08:00+09:00",
-   "provider": "feed",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "SEVENTEENのJEONGHANとJOSHUAによるユニット・JxJが、2027年1月13日と14日に神奈川・Kアリーナ横浜で「JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - JAPAN」の追加公演を開催する。",
-   "force_genre": "artist",
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [
-    "関東"
-   ],
-   "oshi": [],
-   "dates": [
-    "2027-01-13"
-   ],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "ebfc23ea7d7e5c0d",
-   "title": "【 森高千里 】全国ツアー山梨公演終了を報告「一緒にコンサートを作ってくれてありがとう」紅葉の甲府を私服で街歩き＆老舗グルメも満喫",
-   "link": "https://topics.smt.docomo.ne.jp/article/tbs/entertainment/tbs-3104691",
-   "source": "ｄメニューニュース",
-   "image": "https://img.topics.smt.news.goo.ne.jp/picture/tbs/m_tbs-3104691.jpg",
-   "published": "2026-11-23T12:04:00+09:00",
-   "provider": "google",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "【 森高千里 】全国ツアー山梨公演終了を報告「一緒にコンサートを作ってくれてありがとう」紅葉の甲府を私服で街歩き＆老舗グルメも満喫 ｄメニューニュース",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [
-    "北陸・甲信越"
-   ],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "182b7628dcd2327d",
-   "title": "お台場「アイドル初夢ライブ」にアプガ（２）、LinQ、可憐なアイボリー、ideal pecoら20組追加",
-   "link": "https://natalie.mu/music/news/699214",
-   "source": "音楽ナタリー",
-   "image": null,
-   "published": "2026-11-23T12:00:00+09:00",
-   "provider": "feed",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "2027年1月2日と3日に東京・Zepp DiverCity（TOKYO）およびダイバーシティ東京プラザ フェスティバル広場で開催されるライブイベント「謹賀新年！アイドル初夢ライブ 2027」の出演アーティスト第3弾が発表された。",
-   "force_genre": "artist",
-   "genre": "artist",
-   "type": "sonota",
-   "areas": [
-    "関東"
-   ],
-   "oshi": [],
-   "dates": [
-    "2027-01-02"
-   ],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "ceabde5c5e6f7fd7",
-   "title": "『LLRの八門遁甲ライブ』最終公演がルミネtheよしもとにて開催決定！",
-   "link": "https://magazine.fany.lol/297318/",
-   "source": "FANY Magazine",
-   "image": "https://magazine.fany.lol/wp-content/uploads/2026/11/8a6a5781ccaba672502e6f225d142ea7.png",
-   "published": "2026-11-23T12:00:00+09:00",
-   "provider": "feed",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "このたび、芸歴25年目を迎えたLLRが、全8回にわたって開催してきた『LLRの八門遁甲ライブ』の最終公演を 2027年1月7日(木)に、ルミネtheよしもとにて開催することが決定しました！ 本ライブは、LLRが毎年開催される『THE SECOND』の優勝を目指し、毎月ネタ…",
-   "force_genre": "geinin",
-   "genre": "geinin",
-   "type": "kettei",
-   "areas": [
-    "関東"
-   ],
-   "oshi": [],
-   "dates": [
-    "2027-01-07"
-   ],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [
-    {
-     "site": "FANY",
-     "url": "https://ticket.fany.lol/event/detail/23559"
-    }
-   ],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "893cb5fc7c90f19f",
-   "title": "ReoNaが韓国最大級のJ-POPフェス『WONDERLIVET 2026』に出演 韓国初ライブで全7曲を披露",
-   "link": "https://spice.eplus.jp/articles/350620",
-   "source": "エンタメ特化型情報メディア スパイス",
-   "image": null,
-   "published": "2026-11-23T12:00:00+09:00",
-   "provider": "google",
-   "added": "2026-11-28T03:55:37+09:00",
-   "summary": "ReoNaが韓国最大級のJ-POPフェス『WONDERLIVET 2026』に出演 韓国初ライブで全7曲を披露 エンタメ特化型情報メディア スパイス",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "fes",
-   "areas": [],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "fc3260afbd87a09c",
-   "title": "【Novel Core】全国ツアー「BLACK TiE TOUR 2026」が大盛況のうちに閉幕。後藤マサヒロのTHE WILL RABBITS正式加入＆初のファンクラブ限定ライブ開催を発表。 | ニュース | エイベックス・ポータル",
-   "link": "https://avexnet.jp/news/1038475",
-   "source": "エイベックス・ポータル",
-   "image": "https://portal-media-org.avexnet.jp/wp-content/news/uploads/nc261123.jpg",
-   "published": "2026-11-23T11:55:47+09:00",
-   "provider": "google",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "【Novel Core】全国ツアー「BLACK TiE TOUR 2026」が大盛況のうちに閉幕。後藤マサヒロのTHE WILL RABBITS正式加入＆初のファンクラブ限定ライブ開催を発表。 | ニュース | エイベックス・ポータル エイベックス・ポータル",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "2fd5428ea3e59f8e",
-   "title": "【STPR】めておら、初の全国ライブツアー『Meteorites 1st Live Tour ASTERISK*』詳細解禁！5都市15公演を開催、めておら史上最大の動員に挑む",
-   "link": "https://animeanime.jp/release/prtimes/20261123/328871.html",
-   "source": "アニメ！アニメ！",
-   "image": "https://animeanime.jp/release/imgs/list/576402.jpg",
-   "published": "2026-11-23T11:46:00+09:00",
-   "provider": "bing",
-   "added": "2026-11-29T02:30:18+09:00",
-   "summary": "― チケット最速先行受付スタート！ツアーファイナル公演の詳細は近日公開予定 ― 株式会社STPR(本社：東京都渋谷区、代表：秋田堅司、以下「STPR」)は、当社所属の2.5次元歌い手アイドルグループ「めておら - Meteorites -」(読み：めておらいつ／通称：めておら)初の全国ライブツアー『Meteorites 1st Live Tour ASTERISK*』の公演詳細を公開しました。20 ...",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [
-    "東北",
-    "関東",
-    "関西"
-   ],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "721d9fd0d1865180",
-   "title": "4人組インストゥルメンタルバンド POLYPLUS、来年2月に初のビルボードライブ横浜公演開催",
-   "link": "https://realsound.jp/2026/11/post-2591917.html",
-   "source": "リアルサウンド",
-   "image": "https://realsound.jp/wp-content/uploads/2026/11/20261123-polyplus-99.jpeg",
-   "published": "2026-11-23T11:39:34+09:00",
-   "provider": "google",
-   "added": "2026-11-26T12:32:35+09:00",
-   "summary": "4人組インストゥルメンタルバンド POLYPLUS、来年2月に初のビルボードライブ横浜公演開催 リアルサウンド",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [
-    "関東"
-   ],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "692a37391d80a8b3",
-   "title": "歌心りえ、11月22日に「いい夫婦の日」応援ソング披露 ツアー終幕 客席からの光景に感動",
-   "link": "https://www.nikkansports.com/entertainment/photonews/photonews_nsInc_202611230000501-1.html",
-   "source": "日刊スポーツ",
-   "image": "https://www.nikkansports.com/entertainment/news/img/202611230000501-w1300_1.jpg",
-   "published": "2026-11-23T11:39:13+09:00",
-   "provider": "google",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "歌心りえ、11月22日に「いい夫婦の日」応援ソング披露 ツアー終幕 客席からの光景に感動 日刊スポーツ",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [],
-   "oshi": [],
-   "dates": [
-    "2026-11-22"
-   ],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "8a26fe7330415957",
-   "title": "めておら初のファンミーティングツアーが閉幕！ 最終公演をレポート、全国ライブツアーの詳細も発表",
-   "link": "https://www.appbank.net/2026/11/23/youtubernews/3174688.php",
-   "source": "AppBank",
-   "image": "https://www.appbank.net/wp-content/uploads/2026/11/20261123_110650_391_01.webp",
-   "published": "2026-11-23T11:31:20+09:00",
-   "provider": "google",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "めておら初のファンミーティングツアーが閉幕！ 最終公演をレポート、全国ライブツアーの詳細も発表 AppBank",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "7fa3b453e39897ee",
-   "title": "TOMOO、2027年春に弾き語りミニアルバム発売決定！日本武道館公演がファイナルとなる弾き語りツアー開催も発表",
-   "link": "https://www.msn.com/ja-jp/entertainment/music/tomoo-2027%E5%B9%B4%E6%98%A5%E3%81%AB%E5%BC%BE%E3%81%8D%E8%AA%9E%E3%82%8A%E3%83%9F%E3%83%8B%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%E7%99%BA%E5%A3%B2%E6%B1%BA%E5%AE%9A-%E6%97%A5%E6%9C%AC%E6%AD%A6%E9%81%93%E9%A4%A8%E5%85%AC%E6%BC%94%E3%81%8C%E3%83%95%E3%82%A1%E3%82%A4%E3%83%8A%E3%83%AB%E3%81%A8%E3%81%AA%E3%82%8B%E5%BC%BE%E3%81%8D%E8%AA%9E%E3%82%8A%E3%83%84%E3%82%A2%E3%83%BC%E9%96%8B%E5%82%AC%E3%82%82%E7%99%BA%E8%A1%A8/ar-AA2i2f7i",
-   "source": "THE FIRST TIMES on MSN",
-   "image": null,
-   "published": "2026-11-23T11:30:14+09:00",
-   "provider": "bing",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "シンガーソングライター・TOMOOが、2027年春に弾き語りミニアルバムをリリースすることが決定。さらに、2027年4月より全国弾き語りツアーを開催することも同時に発表された。 ■日本武道館での弾き語り公演は、TOMOOにとって初 2027年4月から始まるツアータイトルは『TOMOO 弾き語りツアー 2027 “HERE RIVER ...",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [
-    "関東"
-   ],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "6b4e30be7a8a6941",
-   "title": "RADWIMPS 山口智史＆GLAY TAKURO、ビルボードライブ横浜で“音楽と科学”テーマのライブイベント開催",
-   "link": "https://realsound.jp/2026/11/post-2591904.html",
-   "source": "リアルサウンド",
-   "image": "https://realsound.jp/wp-content/uploads/2026/11/20261123-glayrad-02.jpeg",
-   "published": "2026-11-23T11:29:18+09:00",
-   "provider": "google",
-   "added": "2026-11-27T12:38:04+09:00",
-   "summary": "RADWIMPS 山口智史＆GLAY TAKURO、ビルボードライブ横浜で“音楽と科学”テーマのライブイベント開催 リアルサウンド",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [
-    "関東",
-    "中国・四国"
-   ],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "d0448e22060b4e5f",
-   "title": "日本のバンドTHE ORAL CIGARETTES、2027年4月に初の韓国単独公演を開催！「WONDERLIVET」出演も話題に",
-   "link": "https://kstyle.com/article.ksn?articleNo=2286755",
-   "source": "Kstyle",
-   "image": "https://cdn.livedoor.jp/kstyle/3819050680a495cd70b48224aab0ae23_WI.jpg",
-   "published": "2026-11-23T10:55:50+09:00",
-   "provider": "google",
-   "added": "2026-11-24T14:18:29+09:00",
-   "summary": "日本のバンドTHE ORAL CIGARETTES、2027年4月に初の韓国単独公演を開催！「WONDERLIVET」出演も話題に Kstyle",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "a9525debec479613",
-   "title": "『KKBまるごとかごしまフェス』 人気芸人の登場に…キャスター体験 ...",
-   "link": "https://topics.smt.docomo.ne.jp/article/kkb/region/kkb-20261123-00005099",
-   "source": "dメニューニュース",
-   "image": "https://img.topics.smt.news.goo.ne.jp/-/20261110160945/img/dmenu_service-brand-logo_200x200.png",
-   "published": "2026-11-23T10:45:00+09:00",
-   "provider": "bing",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "このほか、２日間のブース出展では、ナンチクが鹿児島黒牛の試食を用意したり、錦江湾高校の生徒たちが理科の魅力を伝えたりと、鹿児島の魅力や文化知恵や遊び、そして、若い力がまるっと集まったイベントとなりました。",
-   "force_genre": null,
-   "genre": "geinin",
-   "type": "fes",
-   "areas": [
-    "九州・沖縄"
-   ],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "a0133f0e144a9fbf",
-   "title": "大好きなミスチルがドームツアーをするらしい",
-   "link": "https://note.com/moral_clam9855/n/n788b61983dfe",
-   "source": "note",
-   "image": "https://assets.st-note.com/production/uploads/images/339533393/rectangle_large_type_2_fbbb053c7683ef85b1ab29dbb89490ee.png?fit=bounds&quality=85&width=1280",
-   "published": "2026-11-23T10:16:00+09:00",
-   "provider": "bing",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "昨日YouTubeを見ていたら、チャンネル登録しているMr.Children（以下、ミスチル）のポストが流れてきました。 そのポスト内容としては、来年の春からドーム&スタジアムツアーを実施するというもの。 （👇️特設サイトはこちらです） Mr.Children Dome Studium Tour 2027 Mr.Children Dome Studium Tour 2027 開催決定！ tour ...",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "8d155ecada2a8005",
-   "title": "BLUE ENCOUNTが本日の仙台公演を延期、田邊駿一の喉の不調により",
-   "link": "https://natalie.mu/music/news/699225",
-   "source": "音楽ナタリー",
-   "image": null,
-   "published": "2026-11-23T10:14:00+09:00",
-   "provider": "feed",
-   "added": "2026-11-23T10:40:01+09:00",
-   "summary": "BLUE ENCOUNTが本日11月23日に開催を予定していたツアー「BLUE ENCOUNT HALL TOUR 2026 still B.E. coming」宮城・電力ホール公演の延期が発表された。",
-   "force_genre": "artist",
-   "genre": "artist",
-   "type": "chushi",
-   "areas": [
-    "東北"
-   ],
-   "oshi": [],
-   "dates": [
-    "2026-11-23"
-   ],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "02afe5db9b8fcc8d",
-   "title": "歌心りえ「いい夫婦の日」に全国ツアー千秋楽 夫婦円満の秘訣は「無理をしても一緒にいる時間を作ること」",
-   "link": "https://topics.smt.docomo.ne.jp/article/hochi/entertainment/hochi-20261123-OHT1T51030",
-   "source": "ｄメニューニュース",
-   "image": "https://img.topics.smt.news.goo.ne.jp/picture/hochi/m_hochi-20261123-OHT1T51030.jpg",
-   "published": "2026-11-23T10:14:00+09:00",
-   "provider": "google",
-   "added": "2026-11-23T10:40:01+09:00",
-   "summary": "歌心りえ「いい夫婦の日」に全国ツアー千秋楽 夫婦円満の秘訣は「無理をしても一緒にいる時間を作ること」 ｄメニューニュース",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "8ee3e8b51c2383b9",
-   "title": "UVERworld VS シリーズ2026 UVERworld vs BE:FIRST 日本武道館セットリストまとめ",
-   "link": "https://motoryokoblog.com/?p=43156",
-   "source": "もとりょこblog -",
-   "image": "https://motoryokoblog.com/wp-content/uploads/2026/10/261018_uverworld_vs_befirst_fv.png",
-   "published": "2026-11-23T10:10:10+09:00",
-   "provider": "google",
-   "added": "2026-11-26T12:32:35+09:00",
-   "summary": "UVERworld VS シリーズ2026 UVERworld vs BE:FIRST 日本武道館セットリストまとめ もとりょこblog -",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "sonota",
-   "areas": [
-    "関東"
-   ],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "a39ac747cad2cc4f",
-   "title": "【三浦大知 セトリ】DAICHI MIURA LIVE TOUR 2026 Raw / Bare セットリストまとめ",
-   "link": "https://motoryokoblog.com/?p=22836",
-   "source": "もとりょこblog -",
-   "image": "https://motoryokoblog.com/wp-content/uploads/2026/09/daichimiura_22836_fv.png",
-   "published": "2026-11-23T10:07:40+09:00",
-   "provider": "google",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "【三浦大知 セトリ】DAICHI MIURA LIVE TOUR 2026 Raw / Bare セットリストまとめ もとりょこblog -",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "81bf5a6c9d6fbf2d",
-   "title": "センダイガールズ、2027年8月9日に日本武道館大会 チケット料金と12月20日一般発売",
-   "link": "https://mediadogs.jp/2026/11/23/sendai-girls-budokan-tickets/",
-   "source": "https://mediadogs.jp/",
-   "image": "https://mediadogs.jp/wp-content/uploads/2026/11/sendai-girls-budokan-tickets-eyecatch.webp",
-   "published": "2026-11-23T10:07:37+09:00",
-   "provider": "google",
-   "added": "2026-11-23T10:40:01+09:00",
-   "summary": "センダイガールズ、2027年8月9日に日本武道館大会 チケット料金と12月20日一般発売 https://mediadogs.jp/",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "moushikomi",
-   "areas": [
-    "関東"
-   ],
-   "oshi": [],
-   "dates": [
-    "2027-08-09",
-    "2026-12-20"
-   ],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "b55c0b963e2f19dd",
-   "title": "IU（アイユー）、韓国人女性ソロ歌手として初の東京ドーム公演へ…2027年ワールドツアー決定",
-   "link": "https://www.mk.co.kr/jp/hot-issues/12215815",
-   "source": "Maeil Business Newspaper",
-   "image": "https://pimg.mk.co.kr/news/cms/202611/23/news-p.v1.20261123.b09fc6eeb7844cd08f8bd0869108da97_R.jpg",
-   "published": "2026-11-23T09:58:00+09:00",
-   "provider": "bing",
-   "added": "2026-11-29T02:30:18+09:00",
-   "summary": "歌手のIUが、韓国人女性ソロ歌手として初めて日本の東京ドームで単独コンサートを開催し、新たな記録に挑む。IUは23日、公式SNSを通じて「2027 IU WORLD TOUR CONCERT」のポスターとともに、ワールドツアーの日程を発表した。今回のツアーは来年1月16日、タイのバンコクで幕を開ける。その後、高雄、シンガポール、香港、フィリピンのブラカン州、オーストラリアのシドニー、マレーシアのク ...",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [
-    "関東"
-   ],
-   "oshi": [],
-   "dates": [
-    "2027-01-16"
-   ],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "bcd7bbca3be2e7d4",
-   "title": "名古屋発3ピースロックバンドMaki、主催フェス「天和」2026で新曲「school」を初披露！",
-   "link": "https://prtimes.jp/main/html/rd/p/000005212.000019470.html",
-   "source": "PR TIMES",
-   "image": "https://prcdn.freetls.fastly.net/release_image/19470/5212/19470-5212-5f8d439bd778a8627916274feb684b63-1650x1098.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-   "published": "2026-11-23T09:45:21+09:00",
-   "provider": "prtimes",
-   "added": "2026-11-23T10:40:01+09:00",
-   "summary": "[日本コロムビア株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/19470/5212/19470-5212-5f8d439bd778a8627916274feb684b63-1650x1098.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "fes",
-   "areas": [
-    "東海"
-   ],
-   "oshi": [],
-   "dates": [
-    "2026-12-19"
-   ],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [
-    {
-     "site": "ぴあ",
-     "url": "https://w.pia.jp/t/maki-a/"
-    }
-   ],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "d8b8705bbdcd9dc5",
-   "title": "【愛知・瀬戸】日本初上陸！KCBS公認BBQ大会＆入場無料フェスを11月29日同時開催！本場アメリカのBBQ、フードトラック、クラフトビール、音楽ライブ、ホットドッグ早食い大会まで楽しむ1日限りの祭典",
-   "link": "https://prtimes.jp/main/html/rd/p/000001216.000045400.html",
-   "source": "PR TIMES",
-   "image": "https://prcdn.freetls.fastly.net/release_image/45400/1216/45400-1216-dda8283788f76a3cf4a7d43f57f6dc1a-1536x1024.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-   "published": "2026-11-23T09:15:29+09:00",
-   "provider": "prtimes",
-   "added": "2026-11-23T10:40:01+09:00",
-   "summary": "[ウッドデザインパーク株式会社] 2026年11月29日（日）、愛知県瀬戸市のグランピング・BBQ施設「ウッドデザインパーク瀬戸」で、入場無料のBBQフェスを開催！本場アメリカンBBQのフードトラックやクラフトビール、音楽ライブ、ホットドッグ早食い...",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "fes",
-   "areas": [
-    "東海"
-   ],
-   "oshi": [],
-   "dates": [
-    "2026-11-29"
-   ],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "9639d3ce6e723f1a",
-   "title": "Mrs. GREEN APPLE、3年ぶりフルアルバム『POPS』をデジタル先行配信 公開収録イベントも決定",
-   "link": "https://www.sanyonews.jp/photo/detail?article_id=1990488",
-   "source": "山陽新聞",
-   "image": null,
-   "published": "2026-11-23T09:12:48+09:00",
-   "provider": "google",
-   "added": "2026-11-25T13:10:30+09:00",
-   "summary": "Mrs. GREEN APPLE、3年ぶりフルアルバム『POPS』をデジタル先行配信 公開収録イベントも決定 山陽新聞",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "moushikomi",
-   "areas": [
-    "配信"
-   ],
-   "oshi": [
-    "Mrs. GREEN APPLE"
-   ],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "7f9794154ddbcb11",
-   "title": "ヘアエクステ「プルエクステ(R)」、小学生ギャルメディア『KOGYARU』全国ホールツアー『ぎゃる集合！文化祭2026-2027』東京公演で専属モデルのヘアセットを担当",
-   "link": "https://prtimes.jp/main/html/rd/p/000000014.000056504.html",
-   "source": "PR TIMES",
-   "image": "https://prcdn.freetls.fastly.net/release_image/56504/14/56504-14-8b1d310fb500e699cd1e0cc56ba802cf-1086x1448.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-   "published": "2026-11-23T09:00:00+09:00",
-   "provider": "prtimes",
-   "added": "2026-11-23T10:40:01+09:00",
-   "summary": "[クリエイトワン株式会社] クリエイトワン株式会社（本社：愛知県名古屋市、代表取締役：平野 隆喜）は、2026年11月14日（土）に東京都小平市のルネこだいら 小平市民文化会館 大ホールで開催された、小学生ギャルメディア『KOGYARU（コギ...",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [
-    "関東",
-    "東海",
-    "関西"
-   ],
-   "oshi": [],
-   "dates": [
-    "2026-11-14"
-   ],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "32aee962b33c957d",
-   "title": "WurtS CONCERT HALL TOUR Ⅱ -DIGITAL LOVE- セットリストまとめ",
-   "link": "https://motoryokoblog.com/?p=56206",
-   "source": "もとりょこblog -",
-   "image": "https://motoryokoblog.com/wp-content/uploads/2026/11/261117_wurts_cht2_fv.png",
-   "published": "2026-11-23T09:00:00+09:00",
-   "provider": "google",
-   "added": "2026-11-28T03:55:37+09:00",
-   "summary": "WurtS CONCERT HALL TOUR Ⅱ -DIGITAL LOVE- セットリストまとめ もとりょこblog -",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "de51f783740e78af",
-   "title": "ラッセル・ブランドに関する発言を受け、 ある歌手の全英ツアーが中止に",
-   "link": "http://lightnews.blog137.fc2.com/blog-entry-12141.html",
-   "source": "https://lightnews.blog.fc2.com/",
-   "image": "https://blog-imgs-187.fc2.com/l/i/g/lightnews/21643390.jpg",
-   "published": "2026-11-23T08:52:00+09:00",
-   "provider": "google",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "ラッセル・ブランドに関する発言を受け、 ある歌手の全英ツアーが中止に https://lightnews.blog.fc2.com/",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "chushi",
-   "areas": [],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "68b1471d43240ccc",
-   "title": "back number、全国5都市でポップアップストア開催決定 50万人動員のスタジアムツアーを追体験",
-   "link": "https://www.yamagata-np.jp/oricon/print.php?id=2493751",
-   "source": "山形新聞",
-   "image": "https://www.yamagata-np.jp/",
-   "published": "2026-11-23T08:44:54+09:00",
-   "provider": "google",
-   "added": "2026-11-25T13:10:30+09:00",
-   "summary": "back number、全国5都市でポップアップストア開催決定 50万人動員のスタジアムツアーを追体験 山形新聞",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [
-    "東北"
-   ],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "e5bd42eade3a7ab3",
-   "title": "中森明菜、昨年に続きディナーショー開催決定 ツアー追加公演前に5都市10公演を発表",
-   "link": "https://www.sanyonews.jp/article/1954979",
-   "source": "山陽新聞",
-   "image": "https://static.sanyonews.jp/image/article/size1/f/2/6/7/f2676a5513427ad196e50185d8b13cda_1.jpg",
-   "published": "2026-11-23T08:42:56+09:00",
-   "provider": "google",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "中森明菜、昨年に続きディナーショー開催決定 ツアー追加公演前に5都市10公演を発表 山陽新聞",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "3c2677313716edb5",
-   "title": "大阪の年末音楽フェス『レディクレ』追加アーティスト発表 「LIVE HOUSE Antenna」に15組、さらに追加も予告【発表済含めた一覧】",
-   "link": "https://www.sanyonews.jp/article/2016467",
-   "source": "山陽新聞",
-   "image": "https://static.sanyonews.jp/image/article/size1/1/f/6/3/1f6343f85c86676c99d5ba60dc1d83b8_1.jpg",
-   "published": "2026-11-23T08:35:31+09:00",
-   "provider": "google",
-   "added": "2026-11-25T13:10:30+09:00",
-   "summary": "大阪の年末音楽フェス『レディクレ』追加アーティスト発表 「LIVE HOUSE Antenna」に15組、さらに追加も予告【発表済含めた一覧】 山陽新聞",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "fes",
-   "areas": [
-    "関西"
-   ],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "97f1945dc161aaff",
-   "title": "すとぷり、全国11都市18公演のファンミーティングツアー開催決定！11月23日(月・祝)「すとふぁみ」最速先行受付スタート",
-   "link": "https://prtimes.jp/main/html/rd/p/000000862.000059399.html",
-   "source": "PR TIMES",
-   "image": "https://prcdn.freetls.fastly.net/release_image/59399/862/59399-862-3d155426fdf2369048558fae4fa9e911-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-   "published": "2026-11-23T08:00:00+09:00",
-   "provider": "bing",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "株式会社STPR (本社：東京都渋谷区、代表：秋田堅司、以下「STPR」)は、当社所属の2.5次元アイドルグループ「すとぷり」のファンミーティングツアー『すとぷり FAN MEETING TOUR 2027「Dear⇌You」』の開催が決定したことをお知らせいたします。本ツアーは、2027年2月から5月にかけて、全国11都市で全18公演を予定しています。",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "moushikomi",
-   "areas": [
-    "東北",
-    "関東",
-    "関西"
-   ],
-   "oshi": [],
-   "dates": [
-    "2026-11-23"
-   ],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "2c03dadf7312fca5",
-   "title": "【祝！】TOMOO 弾き語りツアー 2027\"HERE RIVER HEAR\" 開催決定！",
-   "link": "https://note.com/tetsu8a/n/nf596e41c6115",
-   "source": "note",
-   "image": "https://assets.st-note.com/production/uploads/images/339777422/rectangle_large_type_2_99fa369bbe6550525588227a0876ffe6.jpeg?fit=bounds&quality=85&width=1280",
-   "published": "2026-11-23T07:19:00+09:00",
-   "provider": "bing",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "TOMOO 弾き語りツアー2027『HERE RIVER HEAR』 LIVE終了後、TOMOOさんが伝えてくれました。 とりあえずFC先行で、大阪・奈良は申し込み済みッ！ 本当にこの人は一切ブレないなぁという大阪城ホールのLIVEで最高でした⭐︎⭐︎⭐︎⭐︎⭐︎ TOMOO 弾き語りツアー 2027 \"HERE RIVER HEAR\" 開催決定！ ▼YOU YOU会員限定チケット先行https: ...",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [
-    "関西"
-   ],
-   "oshi": [],
-   "dates": [],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "8d6030eca67d6b00",
-   "title": "Novel Coreのライブハウスツアー閉幕、初のファンクラブ会員限定 ...",
-   "link": "https://www.msn.com/ja-jp/entertainment/%E5%85%A8%E8%88%AC/novel-core%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%96%E3%83%8F%E3%82%A6%E3%82%B9%E3%83%84%E3%82%A2%E3%83%BC%E9%96%89%E5%B9%95-%E5%88%9D%E3%81%AE%E3%83%95%E3%82%A1%E3%83%B3%E3%82%AF%E3%83%A9%E3%83%96%E4%BC%9A%E5%93%A1%E9%99%90%E5%AE%9A%E3%83%A9%E3%82%A4%E3%83%96%E9%96%8B%E5%82%AC%E3%81%B8/ar-AA2i0TqT",
-   "source": "Billboard JAPAN on MSN",
-   "image": null,
-   "published": "2026-11-23T06:32:20+09:00",
-   "provider": "bing",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "Novel Coreが、自身初となるファンクラブ会員限定ライブ【CORE HOUSE 1st EXCLUSIVE SHOW “UNDER ONE ROOF”】を、2027年1月17日に東京・渋谷WWWで開催する。 全国5都市8公演にわたるライブハウスツアー【BLACK TiE TOUR ...",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [
-    "関東"
-   ],
-   "oshi": [],
-   "dates": [
-    "2027-01-17"
-   ],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [],
-   "image_checked": true,
-   "apply_checked": true
-  },
-  {
-   "id": "177a11350ed7bffb",
-   "title": "MISS MERCY、グループ初となる大阪・愛知・神奈川3カ所を巡るライブツアー開催決定！ - ニュース",
-   "link": "https://www.atpress.ne.jp/news/3915008",
-   "source": "アットプレス",
-   "image": "https://www.atpress.ne.jp/attachments/zkhW7d6woqb0SVwiPhVg.jpg",
-   "published": "2026-11-23T06:29:00+09:00",
-   "provider": "bing",
-   "added": "2026-11-23T21:30:29+09:00",
-   "summary": "スターダストプロモーション所属の7人組ダンスボーカルグループ・MISS MERCY（読み：ミスマーシー）が、11月23日に行われたメジャーデビューワンマンライブで、グループ初となる大阪・愛知・神奈川の3箇所を巡るライブツアーの開催を発表した。 グループ初のライブツアー開催にあたり、メンバーのSHUKAは「まだ出会ったことのないMirror（読み：ミラー・ファンネーム）と新しく出会えることをすごく楽 ...",
-   "force_genre": null,
-   "genre": "artist",
-   "type": "kettei",
-   "areas": [
-    "関東",
-    "東海",
-    "関西"
-   ],
-   "oshi": [],
-   "dates": [
-    "2026-11-23"
-   ],
-   "deadline": null,
-   "sale_start": null,
-   "apply": [
-    {
-     "site": "ローチケ",
-     "url": "https://l-tike.com/missmercy/"
-    }
-   ],
    "image_checked": true,
    "apply_checked": true
   }
@@ -15013,43 +14996,6 @@
    "online": true,
    "areas": [
     "配信"
-   ],
-   "oshi": []
-  },
-  {
-   "id": "4a8040b9fb2e66bf",
-   "title": "ちょっと昭和なヤングたち108",
-   "link": "https://eplus.jp/sf/detail/4628580001-P0030001P021001",
-   "label": "先着",
-   "dates": [
-    "2026-11-30"
-   ],
-   "venues": [
-    "ミニホール新宿Fu-（東京都）"
-   ],
-   "status": "受付中",
-   "online": false,
-   "areas": [
-    "関東",
-    "関西"
-   ],
-   "oshi": []
-  },
-  {
-   "id": "b0af2ef4d3e1057c",
-   "title": "ミネさんと愉快な大喜利ナイト",
-   "link": "https://eplus.jp/sf/detail/4612130001-P0030001P021001",
-   "label": "先着",
-   "dates": [
-    "2026-11-30"
-   ],
-   "venues": [
-    "output（沖縄県）"
-   ],
-   "status": "受付中",
-   "online": false,
-   "areas": [
-    "九州・沖縄"
    ],
    "oshi": []
   },
@@ -15115,15 +15061,18 @@
    "label": "先着",
    "dates": [
     "2026-12-01",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-16"
    ],
    "venues": [
     "イイヅカコスモスコモン 大ホール（福岡県）",
-    "デンカ大牟田文化会館 大ホール（福岡県）"
+    "デンカ大牟田文化会館 大ホール（福岡県）",
+    "大昭ホール龍ケ崎 大ホール（茨城県）"
    ],
    "status": "受付中",
    "online": false,
    "areas": [
+    "関東",
     "九州・沖縄"
    ],
    "oshi": []
@@ -15139,25 +15088,6 @@
    ],
    "venues": [
     "ミニホール新宿Fu-（東京都）"
-   ],
-   "status": "受付中",
-   "online": false,
-   "areas": [
-    "関東",
-    "関西"
-   ],
-   "oshi": []
-  },
-  {
-   "id": "1a117a822fedbdd1",
-   "title": "池袋お笑い劇場 2026 in サンシャイン劇場",
-   "link": "https://eplus.jp/sf/detail/4618710001-P0030001P021001",
-   "label": "先着",
-   "dates": [
-    "2026-12-02"
-   ],
-   "venues": [
-    "サンシャイン劇場（東京都）"
    ],
    "status": "受付中",
    "online": false,
@@ -15419,10 +15349,7 @@
     "2027-02-28",
     "2027-03-07",
     "2027-03-20",
-    "2027-03-27",
-    "2027-04-24",
-    "2027-04-25",
-    "2027-05-01"
+    "2027-03-27"
    ],
    "venues": [
     "サンポートホール高松 大ホール（香川県）",
@@ -15655,6 +15582,42 @@
    "areas": [
     "関東",
     "関西"
+   ],
+   "oshi": []
+  },
+  {
+   "id": "034d0f059cef1b22",
+   "title": "M-1グランプリ2026 決勝直前スペシャルライブ inオリックス劇場",
+   "link": "https://eplus.jp/sf/detail/3988270003-P0030003P021001",
+   "label": "先着",
+   "dates": [
+    "2026-12-14"
+   ],
+   "venues": [
+    "オリックス劇場（大阪府）"
+   ],
+   "status": "受付中",
+   "online": false,
+   "areas": [
+    "関西"
+   ],
+   "oshi": []
+  },
+  {
+   "id": "95925466e0c165e9",
+   "title": "Output LAUGH PROJECT VOL.36 ヤングと沖縄 OUTPUT 2026",
+   "link": "https://eplus.jp/sf/detail/4606540001-P0030001P021001",
+   "label": "先着",
+   "dates": [
+    "2026-12-14"
+   ],
+   "venues": [
+    "output（沖縄県）"
+   ],
+   "status": "受付中",
+   "online": false,
+   "areas": [
+    "九州・沖縄"
    ],
    "oshi": []
   },
@@ -16977,13 +16940,11 @@
    "label": "先着",
    "dates": [
     "2027-03-26",
-    "2027-04-02",
-    "2027-04-17"
+    "2027-04-02"
    ],
    "venues": [
     "ホクト文化ホール(長野県県民文化会館) 大ホール（長野県）",
-    "宇都宮市文化会館 大ホール（栃木県）",
-    "長岡市立劇場 大ホール（新潟県）"
+    "宇都宮市文化会館 大ホール（栃木県）"
    ],
    "status": "受付中",
    "online": false,
@@ -17048,42 +17009,6 @@
    "oshi": []
   },
   {
-   "id": "becb106ee1400cb2",
-   "title": "ザ･ニュースペーパー 社会風刺コント集団 ザ･ニュースペーパーLIVE2027",
-   "link": "https://eplus.jp/sf/detail/4615440001-P0030001P021002",
-   "label": "先着",
-   "dates": [
-    "2027-04-17"
-   ],
-   "venues": [
-    "戸塚区民文化センターさくらプラザ ホール（神奈川県）"
-   ],
-   "status": "受付前",
-   "online": false,
-   "areas": [
-    "関東"
-   ],
-   "oshi": []
-  },
-  {
-   "id": "cd14017931d46eac",
-   "title": "鬼暴!! ものまねLIVE in刈谷 2回目",
-   "link": "https://eplus.jp/sf/detail/4636490001-P0030001P021001",
-   "label": "先着",
-   "dates": [
-    "2027-04-24"
-   ],
-   "venues": [
-    "刈谷市総合文化センター 大ホール（愛知県）"
-   ],
-   "status": "受付前",
-   "online": false,
-   "areas": [
-    "東海"
-   ],
-   "oshi": []
-  },
-  {
    "id": "212a088982f25102",
    "title": "真空ジェシカ全国漫才コントツアー 2026「全国の中にある」熊本",
    "link": "https://eplus.jp/sf/detail/3483340005-P0030026P021001",
@@ -17094,7 +17019,7 @@
    "venues": [
     "くまもと森都心プラザ プラザホール（熊本県）"
    ],
-   "status": "受付前",
+   "status": "予定枚数終了",
    "online": false,
    "areas": [
     "九州・沖縄"
@@ -17102,6 +17027,60 @@
    "oshi": [
     "真空ジェシカ"
    ]
+  },
+  {
+   "id": "9be357d6ca790efe",
+   "title": "ビューティーこくぶ×ミラクルひかる×Mr.シャチホコ 無双!! ものまねLIVE2027 in 群馬",
+   "link": "https://eplus.jp/sf/detail/4457120001-P0030012P021001",
+   "label": "抽選",
+   "dates": [
+    "2027-05-15"
+   ],
+   "venues": [
+    "群馬音楽センター（群馬県）"
+   ],
+   "status": "受付中",
+   "online": false,
+   "areas": [
+    "関東"
+   ],
+   "oshi": []
+  },
+  {
+   "id": "98121e378e5a6a29",
+   "title": "ビューティーこくぶ×ミラクルひかる×Mr.シャチホコ 無双!! ものまねLIVE2027 in 会津",
+   "link": "https://eplus.jp/sf/detail/4457120001-P0030013P021001",
+   "label": "抽選",
+   "dates": [
+    "2027-05-22"
+   ],
+   "venues": [
+    "會津風雅堂（福島県）"
+   ],
+   "status": "受付中",
+   "online": false,
+   "areas": [
+    "東北"
+   ],
+   "oshi": []
+  },
+  {
+   "id": "ab01a9f873fd7f1c",
+   "title": "ビューティーこくぶ×ミラクルひかる×Mr.シャチホコ 無双!! ものまねLIVE2027 in 厚木",
+   "link": "https://eplus.jp/sf/detail/4457120001-P0030014P021001",
+   "label": "抽選",
+   "dates": [
+    "2027-05-23"
+   ],
+   "venues": [
+    "厚木市文化会館 大ホール（神奈川県）"
+   ],
+   "status": "受付中",
+   "online": false,
+   "areas": [
+    "関東"
+   ],
+   "oshi": []
   },
   {
    "id": "e5cc25e9767847d8",
@@ -17118,6 +17097,24 @@
    "online": false,
    "areas": [
     "関東"
+   ],
+   "oshi": []
+  },
+  {
+   "id": "e6892bed440f1b4a",
+   "title": "ビューティーこくぶ×ミラクルひかる×Mr.シャチホコ 無双!! ものまねLIVE2027 in 磐田",
+   "link": "https://eplus.jp/sf/detail/4457120001-P0030015P021001",
+   "label": "抽選",
+   "dates": [
+    "2027-05-30"
+   ],
+   "venues": [
+    "磐田市民文化会館「かたりあ」（静岡県）"
+   ],
+   "status": "受付中",
+   "online": false,
+   "areas": [
+    "東海"
    ],
    "oshi": []
   }
@@ -18288,126 +18285,6 @@
    "seen": "2026-11-27T03:58:47+09:00"
   },
   {
-   "link": "https://eplus.jp/sf/detail/0186410001-P0030092P021002",
-   "title": "美川憲一&コロッケ",
-   "label": "先着",
-   "date": "2027-04-17",
-   "venue": "長岡市立劇場 大ホール（新潟県）",
-   "online": false,
-   "time": "開演：17:00～（開場：16:30～）",
-   "status": "受付中",
-   "page": 6,
-   "seen": "2026-11-28T03:55:37+09:00"
-  },
-  {
-   "link": "https://eplus.jp/sf/detail/4615440001-P0030001P021002",
-   "title": "ザ･ニュースペーパー 社会風刺コント集団 ザ･ニュースペーパーLIVE2027",
-   "label": "先着",
-   "date": "2027-04-17",
-   "venue": "戸塚区民文化センターさくらプラザ ホール（神奈川県）",
-   "online": false,
-   "time": "開演：17:30～（開場：17:00～）",
-   "status": "受付前",
-   "page": 6,
-   "seen": "2026-11-28T03:55:37+09:00"
-  },
-  {
-   "link": "https://eplus.jp/sf/detail/4636490001-P0030001P021001",
-   "title": "鬼暴!! ものまねLIVE in刈谷 2回目",
-   "label": "先着",
-   "date": "2027-04-24",
-   "venue": "刈谷市総合文化センター 大ホール（愛知県）",
-   "online": false,
-   "time": "開演：14:00～（開場：13:15～）",
-   "status": "受付前",
-   "page": 6,
-   "seen": "2026-11-28T03:55:37+09:00"
-  },
-  {
-   "link": "https://eplus.jp/sf/detail/0084810001-P0030376P021001",
-   "title": "清水ミチコ",
-   "label": "抽選",
-   "date": "2027-04-24",
-   "venue": "あきた芸術劇場ミルハス 中ホール（秋田県）",
-   "online": false,
-   "time": "開演：16:30～（開場：16:00～）",
-   "status": "受付中",
-   "page": 6,
-   "seen": "2026-11-28T03:55:37+09:00"
-  },
-  {
-   "link": "https://eplus.jp/sf/detail/0084810001-P0030377P021001",
-   "title": "清水ミチコ",
-   "label": "抽選",
-   "date": "2027-04-25",
-   "venue": "リンクモア平安閣市民ホール(青森市民ホール)（青森県）",
-   "online": false,
-   "time": "開演：16:00～（開場：15:30～）",
-   "status": "受付中",
-   "page": 6,
-   "seen": "2026-11-28T03:55:37+09:00"
-  },
-  {
-   "link": "https://eplus.jp/sf/detail/0084810001-P0030389P021001",
-   "title": "清水ミチコ",
-   "label": "抽選",
-   "date": "2027-05-01",
-   "venue": "沖縄コンベンションセンター 劇場棟（沖縄県）",
-   "online": false,
-   "time": "開演：17:00～（開場：16:15～）",
-   "status": "受付中",
-   "page": 6,
-   "seen": "2026-11-28T03:55:37+09:00"
-  },
-  {
-   "link": "https://eplus.jp/sf/detail/3483340005-P0030026P021001",
-   "title": "真空ジェシカ全国漫才コントツアー 2026「全国の中にある」熊本<振替公演>",
-   "label": "先着",
-   "date": "2027-05-12",
-   "venue": "くまもと森都心プラザ プラザホール（熊本県）",
-   "online": false,
-   "time": "開演：16:00～（開場：15:30～）",
-   "status": "受付前",
-   "page": 6,
-   "seen": "2026-11-28T03:55:37+09:00"
-  },
-  {
-   "link": "https://eplus.jp/sf/detail/3483340005-P0030026P021002",
-   "title": "真空ジェシカ全国漫才コントツアー 2026「全国の中にある」熊本<振替公演>",
-   "label": "先着",
-   "date": "2027-05-12",
-   "venue": "くまもと森都心プラザ プラザホール（熊本県）",
-   "online": false,
-   "time": "開演：19:00～（開場：18:30～）",
-   "status": "受付前",
-   "page": 6,
-   "seen": "2026-11-28T03:55:37+09:00"
-  },
-  {
-   "link": "https://eplus.jp/sf/detail/0008060001-P0030292P021001",
-   "title": "コロッケ ものまねエンターテイメント コロッケコンサート2027",
-   "label": "先着",
-   "date": "2027-05-29",
-   "venue": "市川市文化会館 大ホール（千葉県）",
-   "online": false,
-   "time": "開演：13:30～（開場：13:00～）",
-   "status": "受付中",
-   "page": 6,
-   "seen": "2026-11-28T03:55:37+09:00"
-  },
-  {
-   "link": "https://eplus.jp/sf/detail/0008060001-P0030292P021002",
-   "title": "コロッケ ものまねエンターテイメント コロッケコンサート2027",
-   "label": "先着",
-   "date": "2027-05-29",
-   "venue": "市川市文化会館 大ホール（千葉県）",
-   "online": false,
-   "time": "開演：17:30～（開場：17:00～）",
-   "status": "受付中",
-   "page": 6,
-   "seen": "2026-11-28T03:55:37+09:00"
-  },
-  {
    "link": "https://eplus.jp/sf/detail/4588580001-P0030001P021001",
    "title": "ワハハ本舗特別公演 最後のショービジネス",
    "label": "先着",
@@ -18813,7 +18690,7 @@
    "time": "配信開始：17:30～",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/0127650001-P0030088P021001",
@@ -18825,7 +18702,7 @@
    "time": "配信開始：13:00～",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/0127650001-P0030089P021001",
@@ -18837,7 +18714,7 @@
    "time": "配信開始：17:00～",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4639190002-P0030001P021001",
@@ -18849,7 +18726,7 @@
    "time": "配信開始：19:00～",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4629800002-P0030001P021001",
@@ -18861,31 +18738,7 @@
    "time": "配信開始：12:00～",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
-  },
-  {
-   "link": "https://eplus.jp/sf/detail/4628580001-P0030001P021001",
-   "title": "ちょっと昭和なヤングたち108",
-   "label": "先着",
-   "date": "2026-11-30",
-   "venue": "ミニホール新宿Fu-（東京都）",
-   "online": false,
-   "time": "開演：18:30～（開場：18:00～）",
-   "status": "受付中",
-   "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
-  },
-  {
-   "link": "https://eplus.jp/sf/detail/4612130001-P0030001P021001",
-   "title": "ミネさんと愉快な大喜利ナイト",
-   "label": "先着",
-   "date": "2026-11-30",
-   "venue": "output（沖縄県）",
-   "online": false,
-   "time": "開演：20:00～（開場：19:30～）",
-   "status": "受付中",
-   "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/0063170001-P0030515P021001",
@@ -18897,7 +18750,7 @@
    "time": "開演：14:00～（開場：13:00～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4329490001-P0030008P021001",
@@ -18909,7 +18762,7 @@
    "time": "開演：18:00～（開場：17:00～）",
    "status": "予定枚数終了",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4457520001-P0030174P021001",
@@ -18921,7 +18774,7 @@
    "time": "開演：18:30～（開場：18:10～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4598360002-P0030002P021001",
@@ -18933,7 +18786,7 @@
    "time": "配信開始：19:30～",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4457520001-P0030175P021001",
@@ -18945,19 +18798,7 @@
    "time": "開演：18:30～（開場：18:10～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
-  },
-  {
-   "link": "https://eplus.jp/sf/detail/4618710001-P0030001P021001",
-   "title": "池袋お笑い劇場 2026 in サンシャイン劇場",
-   "label": "先着",
-   "date": "2026-12-02",
-   "venue": "サンシャイン劇場（東京都）",
-   "online": false,
-   "time": "開演：19:00～（開場：18:30～）",
-   "status": "受付中",
-   "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/0063170001-P0030516P021002",
@@ -18969,7 +18810,7 @@
    "time": "開演：14:00～（開場：13:00～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4457520001-P0030176P021001",
@@ -18981,7 +18822,7 @@
    "time": "開演：18:30～（開場：18:10～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4457520001-P0030177P021001",
@@ -18993,7 +18834,7 @@
    "time": "開演：18:30～（開場：18:10～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/2322090001-P0030065P021001",
@@ -19005,7 +18846,7 @@
    "time": "開演：19:00～（開場：18:30～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4457520001-P0030178P021001",
@@ -19017,7 +18858,7 @@
    "time": "開演：13:30～（開場：13:10～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/0031770001-P0030424P021001",
@@ -19029,7 +18870,7 @@
    "time": "開演：14:00～（開場：13:00～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4457520001-P0030179P021001",
@@ -19041,7 +18882,7 @@
    "time": "開演：17:00～（開場：16:40～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4584250001-P0030001P021001",
@@ -19053,7 +18894,7 @@
    "time": "開演：17:00～（開場：16:30～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4600040001-P0030001P021001",
@@ -19065,7 +18906,7 @@
    "time": "開演：19:00～（開場：18:00～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/0413850053-P0030206P021001",
@@ -19077,7 +18918,7 @@
    "time": "開演：12:00～（開場：11:15～）",
    "status": "予定枚数終了",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/0476330001-P0030060P021001",
@@ -19089,7 +18930,7 @@
    "time": "開演：13:00～（開場：12:15～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4457520001-P0030180P021001",
@@ -19101,7 +18942,7 @@
    "time": "開演：13:30～（開場：13:10～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/0413850053-P0030206P021002",
@@ -19113,7 +18954,7 @@
    "time": "開演：15:30～（開場：14:45～）",
    "status": "予定枚数終了",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/0031770001-P0030425P021001",
@@ -19125,7 +18966,7 @@
    "time": "開演：16:00～（開場：15:00～）",
    "status": "予定枚数終了",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/0084810001-P0030355P021001",
@@ -19137,7 +18978,7 @@
    "time": "開演：16:00～（開場：15:00～）",
    "status": "予定枚数終了",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/2322090001-P0030066P021002",
@@ -19149,7 +18990,7 @@
    "time": "開演：16:00～（開場：15:30～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4457520001-P0030181P021001",
@@ -19161,7 +19002,7 @@
    "time": "開演：17:00～（開場：16:40～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/0169030001-P0030060P021001",
@@ -19173,7 +19014,7 @@
    "time": "開演：17:30～（開場：17:00～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/2322090001-P0030067P021002",
@@ -19185,7 +19026,7 @@
    "time": "開演：19:00～（開場：18:15～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/0413850054-P0030207P021001",
@@ -19197,7 +19038,7 @@
    "time": "開演：11:30～（開場：11:00～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4579000001-P0030001P021001",
@@ -19209,7 +19050,7 @@
    "time": "開演：11:30～（開場：10:45～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4604090001-P0030002P021002",
@@ -19221,7 +19062,7 @@
    "time": "開演：13:30～（開場：13:00～）",
    "status": "予定枚数終了",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/0413850054-P0030207P021002",
@@ -19233,7 +19074,7 @@
    "time": "開演：14:30～（開場：14:00～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4457120001-P0030004P021001",
@@ -19245,7 +19086,7 @@
    "time": "開演：15:00～（開場：14:15～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4579000001-P0030001P021002",
@@ -19257,7 +19098,7 @@
    "time": "開演：15:00～（開場：14:15～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/2322090001-P0030068P021002",
@@ -19269,7 +19110,7 @@
    "time": "開演：16:00～（開場：15:30～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4402420001-P0030007P021002",
@@ -19281,7 +19122,7 @@
    "time": "開演：16:30～（開場：15:45～）",
    "status": "予定枚数終了",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/0084810001-P0030358P021001",
@@ -19293,7 +19134,7 @@
    "time": "開演：17:00～（開場：16:00～）",
    "status": "予定枚数終了",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4620490001-P0030001P021001",
@@ -19305,7 +19146,7 @@
    "time": "開演：19:00～（開場：18:00～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/0413850014-P0030208P021001",
@@ -19317,7 +19158,7 @@
    "time": "開演：10:55～（開場：10:10～）",
    "status": "予定枚数終了",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4587070001-P0030001P021001",
@@ -19329,7 +19170,7 @@
    "time": "開演：11:30～（開場：11:00～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/0063170001-P0030520P021001",
@@ -19341,7 +19182,7 @@
    "time": "開演：14:00～（開場：13:00～）",
    "status": "予定枚数終了",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4116590001-P0030013P021001",
@@ -19353,7 +19194,7 @@
    "time": "開演：14:00～（開場：13:15～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/0413850014-P0030208P021002",
@@ -19365,7 +19206,7 @@
    "time": "開演：14:10～（開場：13:25～）",
    "status": "予定枚数終了",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4587070001-P0030001P021002",
@@ -19377,7 +19218,7 @@
    "time": "開演：15:00～（開場：14:30～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/0283200002-P0030066P021001",
@@ -19389,7 +19230,7 @@
    "time": "開演：16:00～（開場：15:15～）",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
   },
   {
    "link": "https://eplus.jp/sf/detail/4606770001-P0030001P021001",
@@ -19401,7 +19242,139 @@
    "time": "配信開始：18:00～",
    "status": "受付中",
    "page": 1,
-   "seen": "2026-11-29T11:02:23+09:00"
+   "seen": "2026-11-29T20:52:29+09:00"
+  },
+  {
+   "link": "https://eplus.jp/sf/detail/3988270003-P0030003P021001",
+   "title": "M-1グランプリ2026 決勝直前スペシャルライブ inオリックス劇場",
+   "label": "先着",
+   "date": "2026-12-14",
+   "venue": "オリックス劇場（大阪府）",
+   "online": false,
+   "time": "開演：19:00～（開場：18:00～）",
+   "status": "受付中",
+   "page": 1,
+   "seen": "2026-11-29T20:52:29+09:00"
+  },
+  {
+   "link": "https://eplus.jp/sf/detail/4606540001-P0030001P021001",
+   "title": "Output LAUGH PROJECT VOL.36 ヤングと沖縄 OUTPUT 2026",
+   "label": "先着",
+   "date": "2026-12-14",
+   "venue": "output（沖縄県）",
+   "online": false,
+   "time": "開演：19:30～（開場：19:00～）",
+   "status": "受付中",
+   "page": 1,
+   "seen": "2026-11-29T20:52:29+09:00"
+  },
+  {
+   "link": "https://eplus.jp/sf/detail/0063170001-P0030517P021001",
+   "title": "綾小路きみまろ 爆笑スーパーライブ2026",
+   "label": "先着",
+   "date": "2026-12-16",
+   "venue": "大昭ホール龍ケ崎 大ホール（茨城県）",
+   "online": false,
+   "time": "開演：14:00～（開場：13:00～）",
+   "status": "受付中",
+   "page": 1,
+   "seen": "2026-11-29T20:52:29+09:00"
+  },
+  {
+   "link": "https://eplus.jp/sf/detail/3483340005-P0030026P021001",
+   "title": "真空ジェシカ全国漫才コントツアー 2026「全国の中にある」熊本<振替公演>",
+   "label": "先着",
+   "date": "2027-05-12",
+   "venue": "くまもと森都心プラザ プラザホール（熊本県）",
+   "online": false,
+   "time": "開演：16:00～（開場：15:30～）",
+   "status": "予定枚数終了",
+   "page": 6,
+   "seen": "2026-11-29T20:52:29+09:00"
+  },
+  {
+   "link": "https://eplus.jp/sf/detail/3483340005-P0030026P021002",
+   "title": "真空ジェシカ全国漫才コントツアー 2026「全国の中にある」熊本<振替公演>",
+   "label": "先着",
+   "date": "2027-05-12",
+   "venue": "くまもと森都心プラザ プラザホール（熊本県）",
+   "online": false,
+   "time": "開演：19:00～（開場：18:30～）",
+   "status": "予定枚数終了",
+   "page": 6,
+   "seen": "2026-11-29T20:52:29+09:00"
+  },
+  {
+   "link": "https://eplus.jp/sf/detail/4457120001-P0030012P021001",
+   "title": "ビューティーこくぶ×ミラクルひかる×Mr.シャチホコ 無双!! ものまねLIVE2027 in 群馬",
+   "label": "抽選",
+   "date": "2027-05-15",
+   "venue": "群馬音楽センター（群馬県）",
+   "online": false,
+   "time": "開演：14:00～（開場：13:15～）",
+   "status": "受付中",
+   "page": 6,
+   "seen": "2026-11-29T20:52:29+09:00"
+  },
+  {
+   "link": "https://eplus.jp/sf/detail/4457120001-P0030013P021001",
+   "title": "ビューティーこくぶ×ミラクルひかる×Mr.シャチホコ 無双!! ものまねLIVE2027 in 会津",
+   "label": "抽選",
+   "date": "2027-05-22",
+   "venue": "會津風雅堂（福島県）",
+   "online": false,
+   "time": "開演：14:00～（開場：13:15～）",
+   "status": "受付中",
+   "page": 6,
+   "seen": "2026-11-29T20:52:29+09:00"
+  },
+  {
+   "link": "https://eplus.jp/sf/detail/4457120001-P0030014P021001",
+   "title": "ビューティーこくぶ×ミラクルひかる×Mr.シャチホコ 無双!! ものまねLIVE2027 in 厚木",
+   "label": "抽選",
+   "date": "2027-05-23",
+   "venue": "厚木市文化会館 大ホール（神奈川県）",
+   "online": false,
+   "time": "開演：14:00～（開場：13:15～）",
+   "status": "受付中",
+   "page": 6,
+   "seen": "2026-11-29T20:52:29+09:00"
+  },
+  {
+   "link": "https://eplus.jp/sf/detail/0008060001-P0030292P021001",
+   "title": "コロッケ ものまねエンターテイメント コロッケコンサート2027",
+   "label": "先着",
+   "date": "2027-05-29",
+   "venue": "市川市文化会館 大ホール（千葉県）",
+   "online": false,
+   "time": "開演：13:30～（開場：13:00～）",
+   "status": "受付中",
+   "page": 6,
+   "seen": "2026-11-29T20:52:29+09:00"
+  },
+  {
+   "link": "https://eplus.jp/sf/detail/0008060001-P0030292P021002",
+   "title": "コロッケ ものまねエンターテイメント コロッケコンサート2027",
+   "label": "先着",
+   "date": "2027-05-29",
+   "venue": "市川市文化会館 大ホール（千葉県）",
+   "online": false,
+   "time": "開演：17:30～（開場：17:00～）",
+   "status": "受付中",
+   "page": 6,
+   "seen": "2026-11-29T20:52:29+09:00"
+  },
+  {
+   "link": "https://eplus.jp/sf/detail/4457120001-P0030015P021001",
+   "title": "ビューティーこくぶ×ミラクルひかる×Mr.シャチホコ 無双!! ものまねLIVE2027 in 磐田",
+   "label": "抽選",
+   "date": "2027-05-30",
+   "venue": "磐田市民文化会館「かたりあ」（静岡県）",
+   "online": false,
+   "time": "開演：14:00～（開場：13:15～）",
+   "status": "受付中",
+   "page": 6,
+   "seen": "2026-11-29T20:52:29+09:00"
   }
  ]
 }
