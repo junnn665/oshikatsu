@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-06T11:19:12+09:00",
+ "updated": "2026-12-06T20:49:07+09:00",
  "total": 600,
- "new": 46,
- "raw": 2352,
- "errors": 11,
- "tickets": 111,
- "eplus": "HTTPError: HTTP Error 503: Service Unavailable"
+ "new": 54,
+ "raw": 2412,
+ "errors": 0,
+ "tickets": 128,
+ "eplus": "100 公演（全6ページ中 [1, 2] を読んだ）"
 }
