@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08T16:06:22+09:00",
+ "updated": "2026-12-09T06:20:20+09:00",
  "total": 600,
- "new": 16,
- "raw": 607,
- "errors": 47,
- "tickets": 131,
- "eplus": "TimeoutError: The read operation timed out"
+ "new": 128,
+ "raw": 2329,
+ "errors": 0,
+ "tickets": 133,
+ "eplus": "100 公演（全6ページ中 [1, 4] を読んだ）"
 }
