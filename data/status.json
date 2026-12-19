@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T18:08:14+09:00",
+ "updated": "2026-12-19T23:58:05+09:00",
  "total": 600,
- "new": 53,
- "raw": 2394,
- "errors": 0,
+ "new": 73,
+ "raw": 2392,
+ "errors": 4,
  "tickets": 140,
  "eplus": "HTTPError: HTTP Error 503: Service Unavailable"
 }
